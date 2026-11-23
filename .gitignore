@@ -3,7 +3,8 @@
 *.vvp
 *.out
 *.log
-
+*.rpt
+*.def
 # Python cache & virtual environments
 __pycache__/
 *.py[cod]
