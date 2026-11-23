@@ -1,0 +1,53 @@
+module alu_shifter_8bit_1stage (
+    input  wire clk,
+    input  wire rst,
+    input  wire [7:0] op_a,
+    input  wire [7:0] op_b,
+    input  wire [2:0] shamt,
+    input  wire [2:0] opcode,
+    output wire [7:0] alu_out
+);
+
+    reg [7:0] a_s0;
+    reg [7:0] b_s0;
+    reg [2:0] sh_s0;
+    reg [2:0] op_s0;
+    always @(posedge clk or posedge rst) begin
+        if (rst) begin
+            a_s0 <= 8'd0;
+            b_s0 <= 8'd0;
+            sh_s0 <= 3'd0;
+            op_s0 <= 3'd0;
+        end else begin
+            a_s0 <= op_a;
+            b_s0 <= op_b;
+            sh_s0 <= shamt;
+            op_s0 <= opcode;
+        end
+    end
+
+    wire [7:0] sh_lvl_0;
+    assign sh_lvl_0 = sh_s0[0] ? (op_s0[0] ? {{1{1'b0}}, a_s0[7:1]} : {a_s0[6:0], {1{1'b0}}}) : a_s0;
+    wire [7:0] sh_lvl_1;
+    assign sh_lvl_1 = sh_s0[1] ? (op_s0[0] ? {{2{1'b0}}, sh_lvl_0[7:2]} : {sh_lvl_0[5:0], {2{1'b0}}}) : sh_lvl_0;
+    wire [7:0] sh_lvl_2;
+    assign sh_lvl_2 = sh_s0[2] ? (op_s0[0] ? {{4{1'b0}}, sh_lvl_1[7:4]} : {sh_lvl_1[3:0], {4{1'b0}}}) : sh_lvl_1;
+
+    wire [7:0] alu_comb;
+    assign alu_comb = (op_s0 == 3'b000) ? (sh_lvl_2 + b_s0) :
+                      (op_s0 == 3'b001) ? (sh_lvl_2 - b_s0) :
+                      (op_s0 == 3'b010) ? (sh_lvl_2 ^ b_s0) :
+                      (op_s0 == 3'b011) ? (sh_lvl_2 & b_s0) :
+                      (op_s0 == 3'b100) ? (sh_lvl_2 | b_s0) :
+                                             ~(sh_lvl_2 ^ b_s0);
+
+    reg [7:0] out_reg;
+    always @(posedge clk or posedge rst) begin
+        if (rst) begin
+            out_reg <= 8'd0;
+        end else begin
+            out_reg <= alu_comb;
+        end
+    end
+    assign alu_out = out_reg;
+endmodule

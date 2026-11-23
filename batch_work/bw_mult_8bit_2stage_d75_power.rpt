@@ -1,0 +1,1716 @@
+OpenROAD f12e2f474102bfb875eeee57fb610d7d7de17770 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+[INFO ODB-0222] Reading LEF file: /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__min.tlef
+[INFO ODB-0223]     Created 14 technology layers
+[INFO ODB-0224]     Created 25 technology vias
+[INFO ODB-0226] Finished LEF file:  /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__min.tlef
+[INFO ODB-0222] Reading LEF file: /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef at line 2.
+
+[INFO ODB-0225]     Created 437 library cells
+[INFO ODB-0226] Finished LEF file:  /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef
+[WARNING IFP-0028] Core area lower left (4.000, 4.000) snapped to (4.140, 5.440).
+[INFO IFP-0001] Added 26 rows of 159 sites.
+Found 0 macro blocks.
+Using 1u default distance from corners.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0010] Tentative 0 to set up sections.
+[INFO PPL-0001] Number of slots          298
+[INFO PPL-0002] Number of I/O            34
+[INFO PPL-0003] Number of I/O w/sink     34
+[INFO PPL-0004] Number of I/O w/o sink   1
+[INFO PPL-0005] Slots per section        200
+[INFO PPL-0006] Slots increase factor    0.01
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 1593.35 um.
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: 460 2720
+[INFO GPL-0004] CoreAreaLxLy: 4140 5440
+[INFO GPL-0005] CoreAreaUxUy: 77280 76160
+[INFO GPL-0006] NumInstances: 326
+[INFO GPL-0007] NumPlaceInstances: 326
+[INFO GPL-0008] NumFixedInstances: 0
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 344
+[INFO GPL-0011] NumPins: 1176
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 81400 81400
+[INFO GPL-0014] CoreAreaLxLy: 4140 5440
+[INFO GPL-0015] CoreAreaUxUy: 77280 76160
+[INFO GPL-0016] CoreArea: 5172460800
+[INFO GPL-0017] NonPlaceInstsArea: 0
+[INFO GPL-0018] PlaceInstsArea: 3502108800
+[INFO GPL-0019] Util(%): 67.71
+[INFO GPL-0020] StdInstsArea: 3502108800
+[INFO GPL-0021] MacroInstsArea: 0
+[InitialPlace]  Iter: 1 CG residual: 0.00000010 HPWL: 3984545
+[InitialPlace]  Iter: 2 CG residual: 0.00000004 HPWL: 3228843
+[InitialPlace]  Iter: 3 CG residual: 0.00000010 HPWL: 3256188
+[InitialPlace]  Iter: 4 CG residual: 0.00000010 HPWL: 3275443
+[InitialPlace]  Iter: 5 CG residual: 0.00000006 HPWL: 3278542
+[INFO GPL-0031] FillerInit: NumGCells: 362
+[INFO GPL-0032] FillerInit: NumGNets: 344
+[INFO GPL-0033] FillerInit: NumGPins: 1176
+[INFO GPL-0023] TargetDensity: 0.75
+[INFO GPL-0024] AveragePlaceInstArea: 10742665
+[INFO GPL-0025] IdealBinArea: 14323553
+[INFO GPL-0026] IdealBinCnt: 361
+[INFO GPL-0027] TotalBinArea: 5172460800
+[INFO GPL-0028] BinCnt: 16 16
+[INFO GPL-0029] BinSize: 4572 4420
+[INFO GPL-0030] NumBins: 256
+[NesterovSolve] Iter: 1 overflow: 0.954037 HPWL: 1158458
+[NesterovSolve] Iter: 10 overflow: 0.946194 HPWL: 1223343
+[NesterovSolve] Iter: 20 overflow: 0.945749 HPWL: 1233064
+[NesterovSolve] Iter: 30 overflow: 0.945686 HPWL: 1237985
+[NesterovSolve] Iter: 40 overflow: 0.945732 HPWL: 1237295
+[NesterovSolve] Iter: 50 overflow: 0.945847 HPWL: 1236973
+[NesterovSolve] Iter: 60 overflow: 0.945821 HPWL: 1237787
+[NesterovSolve] Iter: 70 overflow: 0.945731 HPWL: 1237651
+[NesterovSolve] Iter: 80 overflow: 0.945699 HPWL: 1236658
+[NesterovSolve] Iter: 90 overflow: 0.945695 HPWL: 1236081
+[NesterovSolve] Iter: 100 overflow: 0.945654 HPWL: 1236733
+[NesterovSolve] Iter: 110 overflow: 0.945597 HPWL: 1238073
+[NesterovSolve] Iter: 120 overflow: 0.945522 HPWL: 1240610
+[NesterovSolve] Iter: 130 overflow: 0.945404 HPWL: 1247507
+[NesterovSolve] Iter: 140 overflow: 0.945184 HPWL: 1262758
+[NesterovSolve] Iter: 150 overflow: 0.944547 HPWL: 1289215
+[NesterovSolve] Iter: 160 overflow: 0.929826 HPWL: 1332518
+[NesterovSolve] Iter: 170 overflow: 0.921876 HPWL: 1394110
+[NesterovSolve] Iter: 180 overflow: 0.912396 HPWL: 1481455
+[NesterovSolve] Iter: 190 overflow: 0.889433 HPWL: 1598834
+[NesterovSolve] Iter: 200 overflow: 0.864369 HPWL: 1736438
+[NesterovSolve] Iter: 210 overflow: 0.846653 HPWL: 1896382
+[NesterovSolve] Iter: 220 overflow: 0.812135 HPWL: 2088831
+[NesterovSolve] Iter: 230 overflow: 0.783487 HPWL: 2273936
+[NesterovSolve] Iter: 240 overflow: 0.744287 HPWL: 2490308
+[NesterovSolve] Iter: 250 overflow: 0.701142 HPWL: 2703727
+[NesterovSolve] Iter: 260 overflow: 0.659126 HPWL: 2924274
+[NesterovSolve] Iter: 270 overflow: 0.616349 HPWL: 3126010
+[NesterovSolve] Iter: 280 overflow: 0.568703 HPWL: 3316885
+[NesterovSolve] Iter: 290 overflow: 0.518759 HPWL: 3508721
+[NesterovSolve] Iter: 300 overflow: 0.468845 HPWL: 3663421
+[NesterovSolve] Iter: 310 overflow: 0.412557 HPWL: 3814789
+[NesterovSolve] Iter: 320 overflow: 0.358142 HPWL: 3886640
+[NesterovSolve] Iter: 330 overflow: 0.303771 HPWL: 3982071
+[NesterovSolve] Iter: 340 overflow: 0.258656 HPWL: 4041239
+[NesterovSolve] Iter: 350 overflow: 0.233796 HPWL: 4057078
+[NesterovSolve] Iter: 360 overflow: 0.214737 HPWL: 4119219
+[NesterovSolve] Iter: 370 overflow: 0.186099 HPWL: 4138298
+[NesterovSolve] Iter: 380 overflow: 0.155046 HPWL: 4169885
+[NesterovSolve] Iter: 390 overflow: 0.131138 HPWL: 4198628
+[NesterovSolve] Iter: 400 overflow: 0.113547 HPWL: 4209453
+[NesterovSolve] Iter: 410 overflow: 0.10396 HPWL: 4234958
+[NesterovSolve] Finished with Overflow: 0.099233
+[WARNING DPL-0011] Could not find power special net.
+Placement Analysis
+---------------------------------
+total displacement        872.0 u
+average displacement        2.7 u
+max displacement           13.1 u
+original HPWL            4245.1 u
+legalized HPWL           5209.0 u
+delta HPWL                   23 %
+
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                1000
+Number of layers:     13
+Number of macros:     437
+Number of vias:       25
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   bw_mult_8bit_2stage
+Die area:                 ( 0 0 ) ( 81400 81400 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     326
+Number of terminals:      34
+Number of snets:          0
+Number of nets:           344
+
+[INFO DRT-0167] List of default vias:
+  Layer mcon
+    default via: L1M1_PR
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 51.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete licon.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] licon shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 10603.
+[INFO DRT-0033] mcon shape region query size = 0.
+[INFO DRT-0033] met1 shape region query size = 2130.
+[INFO DRT-0033] via shape region query size = 0.
+[INFO DRT-0033] met2 shape region query size = 34.
+[INFO DRT-0033] via2 shape region query size = 0.
+[INFO DRT-0033] met3 shape region query size = 0.
+[INFO DRT-0033] via3 shape region query size = 0.
+[INFO DRT-0033] met4 shape region query size = 0.
+[INFO DRT-0033] via4 shape region query size = 0.
+[INFO DRT-0033] met5 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 100 pins.
+[INFO DRT-0078]   Complete 194 pins.
+[INFO DRT-0081]   Complete 51 unique inst patterns.
+[INFO DRT-0084]   Complete 151 groups.
+#scanned instances     = 326
+#unique  instances     = 51
+#stdCellGenAp          = 1444
+#stdCellValidPlanarAp  = 8
+#stdCellValidViaAp     = 1152
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 1142
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:01, memory = 115.95 (MB), peak = 159.34 (MB)
+[INFO DRT-0185] Post process initialize RPin region query.
+
+Generating GCell with size = 15 tracks, using layer li1 pitch  = 0.46
+li1 V Track-Pitch = 0.46000  line-2-Via Pitch = 0.34000
+met1 H Track-Pitch = 0.34000  line-2-Via Pitch = 0.32500
+met2 V Track-Pitch = 0.46000  line-2-Via Pitch = 0.34000
+met3 H Track-Pitch = 0.68000  line-2-Via Pitch = 0.61000
+met4 V Track-Pitch = 0.92000  line-2-Via Pitch = 0.61500
+met5 H Track-Pitch = 3.40000  line-2-Via Pitch = 3.11000
+
+initializing congestion map...
+
+start routing resource analysis ...
+
+             Routing   #Avail     #Track     #Total     %Gcell
+Layer      Direction    Track    Blocked      Gcell    Blocked
+--------------------------------------------------------------
+li1             V         177          0        121     69.42%
+met1            H         239          0        121      1.65%
+met2            V         177          0        121      0.00%
+met3            H         120          0        121      0.00%
+met4            V          88          0        121      0.00%
+met5            H          24          0        121      0.00%
+--------------------------------------------------------------
+Total                     825      0.00%        726     11.85%
+
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 116.29 (MB), peak = 159.34 (MB)
+
+
+generating net topology...
+done net topology...
+[INFO DRT-0032] FR_MASTERSLICE grObj region query size = 0.
+[INFO DRT-0032] licon grObj region query size = 0.
+[INFO DRT-0032] li1 grObj region query size = 662.
+[INFO DRT-0032] mcon grObj region query size = 0.
+[INFO DRT-0032] met1 grObj region query size = 0.
+[INFO DRT-0032] via grObj region query size = 0.
+[INFO DRT-0032] met2 grObj region query size = 0.
+[INFO DRT-0032] via2 grObj region query size = 0.
+[INFO DRT-0032] met3 grObj region query size = 0.
+[INFO DRT-0032] via3 grObj region query size = 0.
+[INFO DRT-0032] met4 grObj region query size = 0.
+[INFO DRT-0032] via4 grObj region query size = 0.
+[INFO DRT-0032] met5 grObj region query size = 0.
+
+start reporting 2D congestion ...
+
+              #OverCon  %OverCon
+Direction        GCell     GCell
+--------------------------------
+    H               0     0.00%
+    V               0     0.00%
+worstConH:  78.12%
+worstConV:  73.68%
+
+
+start 0th optimization iteration ...
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 142.56 (MB), peak = 159.34 (MB)
+
+
+start 1st optimization iteration ...
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 143.14 (MB), peak = 159.34 (MB)
+
+
+start 2nd optimization iteration ...
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 143.15 (MB), peak = 159.34 (MB)
+
+
+start reporting 2D congestion ...
+
+              #OverCon  %OverCon
+Direction        GCell     GCell
+--------------------------------
+    H               0     0.00%
+    V               0     0.00%
+worstConH:  78.12%
+worstConV:  73.68%
+
+layer assignment...
+done layer assignment...
+
+start 0th optimization iteration ...
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 143.27 (MB), peak = 159.34 (MB)
+
+
+start reporting 3D congestion ...
+
+---------- li1 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- met1 ----------
+numOverConGCell: 9, %OverConGCell:   7.44%
+---------- met2 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- met3 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- met4 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- met5 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+
+[WARNING DRT-0203] dbGcellGrid already exists in db. Clearing existing dbGCellGrid.
+[INFO DRT-0151] Reading guide.
+
+Number of guides:     3950
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X -5 DO 11 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y -5 DO 11 STEP 6900 ;
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete licon.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete licon (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] licon guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 781.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 577.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 283.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 51.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 7.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 1.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 1071 vertical wires in 1 frboxes and 629 horizontal wires in 1 frboxes.
+[INFO DRT-0186] Done with 100 vertical wires in 1 frboxes and 175 horizontal wires in 1 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 145.64 (MB), peak = 159.34 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 145.64 (MB), peak = 159.34 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:03, memory = 181.16 (MB).
+    Completing 20% with 22 violations.
+    elapsed time = 00:00:06, memory = 194.98 (MB).
+    Completing 30% with 40 violations.
+    elapsed time = 00:00:07, memory = 208.21 (MB).
+    Completing 40% with 55 violations.
+    elapsed time = 00:00:08, memory = 208.21 (MB).
+[INFO DRT-0199]   Number of violations = 169.
+[INFO DRT-0267] cpu time = 00:00:08, elapsed time = 00:00:08, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6544 um.
+Total wire length on LAYER li1 = 171 um.
+Total wire length on LAYER met1 = 2934 um.
+Total wire length on LAYER met2 = 2742 um.
+Total wire length on LAYER met3 = 523 um.
+Total wire length on LAYER met4 = 132 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2199.
+Up-via summary (total 2199):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1150
+           met1     963
+           met2      74
+           met3      10
+           met4       2
+-----------------------
+                   2199
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 169 violations.
+    elapsed time = 00:00:01, memory = 537.08 (MB).
+    Completing 20% with 164 violations.
+    elapsed time = 00:00:03, memory = 537.08 (MB).
+    Completing 30% with 108 violations.
+    elapsed time = 00:00:04, memory = 537.08 (MB).
+    Completing 40% with 73 violations.
+    elapsed time = 00:00:08, memory = 537.08 (MB).
+[INFO DRT-0199]   Number of violations = 37.
+[INFO DRT-0267] cpu time = 00:00:08, elapsed time = 00:00:08, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6432 um.
+Total wire length on LAYER li1 = 161 um.
+Total wire length on LAYER met1 = 2876 um.
+Total wire length on LAYER met2 = 2702 um.
+Total wire length on LAYER met3 = 519 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2169.
+Up-via summary (total 2169):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1143
+           met1     941
+           met2      73
+           met3      10
+           met4       2
+-----------------------
+                   2169
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 37 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 20% with 37 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 30% with 37 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 40% with 37 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 50% with 37 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 60% with 37 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 70% with 32 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 80% with 32 violations.
+    elapsed time = 00:00:02, memory = 537.08 (MB).
+    Completing 90% with 17 violations.
+    elapsed time = 00:00:07, memory = 537.08 (MB).
+    Completing 100% with 15 violations.
+    elapsed time = 00:00:07, memory = 537.08 (MB).
+[INFO DRT-0199]   Number of violations = 15.
+[INFO DRT-0267] cpu time = 00:00:07, elapsed time = 00:00:07, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6450 um.
+Total wire length on LAYER li1 = 142 um.
+Total wire length on LAYER met1 = 2859 um.
+Total wire length on LAYER met2 = 2777 um.
+Total wire length on LAYER met3 = 499 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2205.
+Up-via summary (total 2205):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1145
+           met1     974
+           met2      74
+           met3      10
+           met4       2
+-----------------------
+                   2205
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 15 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 20% with 10 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 30% with 8 violations.
+    elapsed time = 00:00:01, memory = 537.08 (MB).
+    Completing 40% with 5 violations.
+    elapsed time = 00:00:01, memory = 537.08 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6449 um.
+Total wire length on LAYER li1 = 136 um.
+Total wire length on LAYER met1 = 2860 um.
+Total wire length on LAYER met2 = 2787 um.
+Total wire length on LAYER met3 = 492 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2207.
+Up-via summary (total 2207):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1141
+           met1     982
+           met2      72
+           met3      10
+           met4       2
+-----------------------
+                   2207
+
+
+[INFO DRT-0195] Start 17th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 40% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6449 um.
+Total wire length on LAYER li1 = 136 um.
+Total wire length on LAYER met1 = 2860 um.
+Total wire length on LAYER met2 = 2787 um.
+Total wire length on LAYER met3 = 492 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2207.
+Up-via summary (total 2207):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1141
+           met1     982
+           met2      72
+           met3      10
+           met4       2
+-----------------------
+                   2207
+
+
+[INFO DRT-0195] Start 25th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 40% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 50% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 60% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 70% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 80% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 90% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6449 um.
+Total wire length on LAYER li1 = 136 um.
+Total wire length on LAYER met1 = 2860 um.
+Total wire length on LAYER met2 = 2787 um.
+Total wire length on LAYER met3 = 492 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2207.
+Up-via summary (total 2207):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1141
+           met1     982
+           met2      72
+           met3      10
+           met4       2
+-----------------------
+                   2207
+
+
+[INFO DRT-0195] Start 33rd optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 40% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 50% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 60% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 70% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 80% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 90% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6449 um.
+Total wire length on LAYER li1 = 136 um.
+Total wire length on LAYER met1 = 2860 um.
+Total wire length on LAYER met2 = 2787 um.
+Total wire length on LAYER met3 = 492 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2207.
+Up-via summary (total 2207):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1141
+           met1     982
+           met2      72
+           met3      10
+           met4       2
+-----------------------
+                   2207
+
+
+[INFO DRT-0195] Start 41st optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 40% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 50% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 60% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 70% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 80% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 90% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6449 um.
+Total wire length on LAYER li1 = 136 um.
+Total wire length on LAYER met1 = 2860 um.
+Total wire length on LAYER met2 = 2787 um.
+Total wire length on LAYER met3 = 492 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2207.
+Up-via summary (total 2207):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1141
+           met1     982
+           met2      72
+           met3      10
+           met4       2
+-----------------------
+                   2207
+
+
+[INFO DRT-0195] Start 49th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 40% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 50% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 60% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 70% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 80% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 90% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6449 um.
+Total wire length on LAYER li1 = 136 um.
+Total wire length on LAYER met1 = 2860 um.
+Total wire length on LAYER met2 = 2787 um.
+Total wire length on LAYER met3 = 492 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2207.
+Up-via summary (total 2207):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1141
+           met1     982
+           met2      72
+           met3      10
+           met4       2
+-----------------------
+                   2207
+
+
+[INFO DRT-0195] Start 57th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 40% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 50% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 60% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 70% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 80% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 90% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 537.08 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 537.08 (MB), peak = 536.77 (MB)
+Total wire length = 6449 um.
+Total wire length on LAYER li1 = 136 um.
+Total wire length on LAYER met1 = 2860 um.
+Total wire length on LAYER met2 = 2787 um.
+Total wire length on LAYER met3 = 492 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2207.
+Up-via summary (total 2207):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1141
+           met1     982
+           met2      72
+           met3      10
+           met4       2
+-----------------------
+                   2207
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 6449 um.
+Total wire length on LAYER li1 = 136 um.
+Total wire length on LAYER met1 = 2860 um.
+Total wire length on LAYER met2 = 2787 um.
+Total wire length on LAYER met3 = 492 um.
+Total wire length on LAYER met4 = 131 um.
+Total wire length on LAYER met5 = 40 um.
+Total number of vias = 2207.
+Up-via summary (total 2207):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    1141
+           met1     982
+           met2      72
+           met3      10
+           met4       2
+-----------------------
+                   2207
+
+
+[INFO DRT-0267] cpu time = 00:00:26, elapsed time = 00:00:26, memory = 537.08 (MB), peak = 536.77 (MB)
+
+[INFO DRT-0180] Post processing.
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _516_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0024    0.8953 ^ _378_/A (sky130_fd_sc_hd__nand2_1)
+   0.0089    0.1435    0.1710    1.0662 v _378_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1435    0.0000    1.0663 v _384_/C (sky130_fd_sc_hd__maj3_1)
+   0.0098    0.1002    0.4246    1.4909 v _384_/X (sky130_fd_sc_hd__maj3_1)
+             0.1002    0.0002    1.4910 v _390_/B (sky130_fd_sc_hd__xor3_1)
+   0.0083    0.0970    0.4036    1.8947 v _390_/X (sky130_fd_sc_hd__xor3_1)
+             0.0970    0.0001    1.8948 v _392_/B (sky130_fd_sc_hd__xor2_1)
+   0.0066    0.0695    0.1737    2.0685 v _392_/X (sky130_fd_sc_hd__xor2_1)
+             0.0695    0.0000    2.0685 v _395_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0057    0.0448    0.1491    2.2175 v _395_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.0448    0.0001    2.2176 v _409_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0101    0.0671    0.1983    2.4159 v _409_/X (sky130_fd_sc_hd__o21a_1)
+             0.0671    0.0001    2.4160 v _424_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0100    0.0668    0.2066    2.6226 v _424_/X (sky130_fd_sc_hd__o21a_1)
+             0.0668    0.0002    2.6228 v _440_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0098    0.0660    0.2059    2.8287 v _440_/X (sky130_fd_sc_hd__o21a_1)
+             0.0660    0.0001    2.8288 v _455_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0096    0.0650    0.2046    3.0334 v _455_/X (sky130_fd_sc_hd__o21a_1)
+             0.0650    0.0002    3.0336 v _467_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0091    0.0628    0.2022    3.2357 v _467_/X (sky130_fd_sc_hd__o21a_1)
+             0.0628    0.0001    3.2359 v _473_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0046    0.1868    0.1831    3.4189 ^ _473_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.1868    0.0000    3.4189 ^ _475_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0036    0.0963    0.1645    3.5834 ^ _475_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.0963    0.0001    3.5835 ^ _516_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.5835   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0028    2.0028   clock network delay (propagated)
+                       0.0000    2.0028   clock reconvergence pessimism
+                                 2.0028 ^ _516_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0344    2.0372   library setup time
+                                 2.0372   data required time
+-------------------------------------------------------------------------------
+                                 2.0372   data required time
+                                -3.5835   data arrival time
+-------------------------------------------------------------------------------
+                                -1.5463   slack (VIOLATED)
+
+
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _517_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0024    0.8953 ^ _378_/A (sky130_fd_sc_hd__nand2_1)
+   0.0089    0.1435    0.1710    1.0662 v _378_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1435    0.0000    1.0663 v _384_/C (sky130_fd_sc_hd__maj3_1)
+   0.0098    0.1002    0.4246    1.4909 v _384_/X (sky130_fd_sc_hd__maj3_1)
+             0.1002    0.0002    1.4910 v _390_/B (sky130_fd_sc_hd__xor3_1)
+   0.0083    0.0970    0.4036    1.8947 v _390_/X (sky130_fd_sc_hd__xor3_1)
+             0.0970    0.0001    1.8948 v _392_/B (sky130_fd_sc_hd__xor2_1)
+   0.0066    0.0695    0.1737    2.0685 v _392_/X (sky130_fd_sc_hd__xor2_1)
+             0.0695    0.0000    2.0685 v _395_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0057    0.0448    0.1491    2.2175 v _395_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.0448    0.0001    2.2176 v _409_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0101    0.0671    0.1983    2.4159 v _409_/X (sky130_fd_sc_hd__o21a_1)
+             0.0671    0.0001    2.4160 v _424_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0100    0.0668    0.2066    2.6226 v _424_/X (sky130_fd_sc_hd__o21a_1)
+             0.0668    0.0002    2.6228 v _440_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0098    0.0660    0.2059    2.8287 v _440_/X (sky130_fd_sc_hd__o21a_1)
+             0.0660    0.0001    2.8288 v _455_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0096    0.0650    0.2046    3.0334 v _455_/X (sky130_fd_sc_hd__o21a_1)
+             0.0650    0.0002    3.0336 v _467_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0091    0.0628    0.2022    3.2357 v _467_/X (sky130_fd_sc_hd__o21a_1)
+             0.0628    0.0001    3.2359 v _473_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0046    0.1868    0.1831    3.4189 ^ _473_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.1868    0.0000    3.4190 ^ _476_/B1 (sky130_fd_sc_hd__o311ai_0)
+   0.0028    0.1277    0.1593    3.5782 v _476_/Y (sky130_fd_sc_hd__o311ai_0)
+             0.1277    0.0000    3.5783 v _517_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.5783   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0028    2.0028   clock network delay (propagated)
+                       0.0000    2.0028   clock reconvergence pessimism
+                                 2.0028 ^ _517_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0508    2.0536   library setup time
+                                 2.0536   data required time
+-------------------------------------------------------------------------------
+                                 2.0536   data required time
+                                -3.5783   data arrival time
+-------------------------------------------------------------------------------
+                                -1.5246   slack (VIOLATED)
+
+
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _515_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0024    0.8953 ^ _378_/A (sky130_fd_sc_hd__nand2_1)
+   0.0089    0.1435    0.1710    1.0662 v _378_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1435    0.0000    1.0663 v _384_/C (sky130_fd_sc_hd__maj3_1)
+   0.0098    0.1002    0.4246    1.4909 v _384_/X (sky130_fd_sc_hd__maj3_1)
+             0.1002    0.0002    1.4910 v _390_/B (sky130_fd_sc_hd__xor3_1)
+   0.0083    0.0970    0.4036    1.8947 v _390_/X (sky130_fd_sc_hd__xor3_1)
+             0.0970    0.0001    1.8948 v _392_/B (sky130_fd_sc_hd__xor2_1)
+   0.0066    0.0695    0.1737    2.0685 v _392_/X (sky130_fd_sc_hd__xor2_1)
+             0.0695    0.0000    2.0685 v _395_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0057    0.0448    0.1491    2.2175 v _395_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.0448    0.0001    2.2176 v _409_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0101    0.0671    0.1983    2.4159 v _409_/X (sky130_fd_sc_hd__o21a_1)
+             0.0671    0.0001    2.4160 v _424_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0100    0.0668    0.2066    2.6226 v _424_/X (sky130_fd_sc_hd__o21a_1)
+             0.0668    0.0002    2.6228 v _440_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0098    0.0660    0.2059    2.8287 v _440_/X (sky130_fd_sc_hd__o21a_1)
+             0.0660    0.0001    2.8288 v _455_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0096    0.0650    0.2046    3.0334 v _455_/X (sky130_fd_sc_hd__o21a_1)
+             0.0650    0.0002    3.0336 v _467_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0091    0.0628    0.2022    3.2357 v _467_/X (sky130_fd_sc_hd__o21a_1)
+             0.0628    0.0001    3.2358 v _469_/A (sky130_fd_sc_hd__nor2_1)
+   0.0039    0.0939    0.1169    3.3527 ^ _469_/Y (sky130_fd_sc_hd__nor2_1)
+             0.0939    0.0001    3.3527 ^ _515_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.3527   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0028    2.0028   clock network delay (propagated)
+                       0.0000    2.0028   clock reconvergence pessimism
+                                 2.0028 ^ _515_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0349    2.0377   library setup time
+                                 2.0377   data required time
+-------------------------------------------------------------------------------
+                                 2.0377   data required time
+                                -3.3527   data arrival time
+-------------------------------------------------------------------------------
+                                -1.3150   slack (VIOLATED)
+
+
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _514_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0024    0.8953 ^ _378_/A (sky130_fd_sc_hd__nand2_1)
+   0.0089    0.1435    0.1710    1.0662 v _378_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1435    0.0000    1.0663 v _384_/C (sky130_fd_sc_hd__maj3_1)
+   0.0098    0.1002    0.4246    1.4909 v _384_/X (sky130_fd_sc_hd__maj3_1)
+             0.1002    0.0002    1.4910 v _390_/B (sky130_fd_sc_hd__xor3_1)
+   0.0083    0.0970    0.4036    1.8947 v _390_/X (sky130_fd_sc_hd__xor3_1)
+             0.0970    0.0001    1.8948 v _392_/B (sky130_fd_sc_hd__xor2_1)
+   0.0066    0.0695    0.1737    2.0685 v _392_/X (sky130_fd_sc_hd__xor2_1)
+             0.0695    0.0000    2.0685 v _395_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0057    0.0448    0.1491    2.2175 v _395_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.0448    0.0001    2.2176 v _409_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0101    0.0671    0.1983    2.4159 v _409_/X (sky130_fd_sc_hd__o21a_1)
+             0.0671    0.0001    2.4160 v _424_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0100    0.0668    0.2066    2.6226 v _424_/X (sky130_fd_sc_hd__o21a_1)
+             0.0668    0.0002    2.6228 v _440_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0098    0.0660    0.2059    2.8287 v _440_/X (sky130_fd_sc_hd__o21a_1)
+             0.0660    0.0001    2.8288 v _455_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0096    0.0650    0.2046    3.0334 v _455_/X (sky130_fd_sc_hd__o21a_1)
+             0.0650    0.0002    3.0336 v _457_/A (sky130_fd_sc_hd__nor2_1)
+   0.0030    0.0788    0.1058    3.1394 ^ _457_/Y (sky130_fd_sc_hd__nor2_1)
+             0.0788    0.0000    3.1394 ^ _514_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.1394   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0026    2.0026   clock network delay (propagated)
+                       0.0000    2.0026   clock reconvergence pessimism
+                                 2.0026 ^ _514_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0378    2.0404   library setup time
+                                 2.0404   data required time
+-------------------------------------------------------------------------------
+                                 2.0404   data required time
+                                -3.1394   data arrival time
+-------------------------------------------------------------------------------
+                                -1.0991   slack (VIOLATED)
+
+
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _513_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0024    0.8953 ^ _378_/A (sky130_fd_sc_hd__nand2_1)
+   0.0089    0.1435    0.1710    1.0662 v _378_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1435    0.0000    1.0663 v _384_/C (sky130_fd_sc_hd__maj3_1)
+   0.0098    0.1002    0.4246    1.4909 v _384_/X (sky130_fd_sc_hd__maj3_1)
+             0.1002    0.0002    1.4910 v _390_/B (sky130_fd_sc_hd__xor3_1)
+   0.0083    0.0970    0.4036    1.8947 v _390_/X (sky130_fd_sc_hd__xor3_1)
+             0.0970    0.0001    1.8948 v _392_/B (sky130_fd_sc_hd__xor2_1)
+   0.0066    0.0695    0.1737    2.0685 v _392_/X (sky130_fd_sc_hd__xor2_1)
+             0.0695    0.0000    2.0685 v _395_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0057    0.0448    0.1491    2.2175 v _395_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.0448    0.0001    2.2176 v _409_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0101    0.0671    0.1983    2.4159 v _409_/X (sky130_fd_sc_hd__o21a_1)
+             0.0671    0.0001    2.4160 v _424_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0100    0.0668    0.2066    2.6226 v _424_/X (sky130_fd_sc_hd__o21a_1)
+             0.0668    0.0002    2.6228 v _440_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0098    0.0660    0.2059    2.8287 v _440_/X (sky130_fd_sc_hd__o21a_1)
+             0.0660    0.0001    2.8288 v _442_/A (sky130_fd_sc_hd__nor2_1)
+   0.0030    0.0793    0.1065    2.9353 ^ _442_/Y (sky130_fd_sc_hd__nor2_1)
+             0.0793    0.0000    2.9353 ^ _513_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 2.9353   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0022    2.0022   clock network delay (propagated)
+                       0.0000    2.0022   clock reconvergence pessimism
+                                 2.0022 ^ _513_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0377    2.0400   library setup time
+                                 2.0400   data required time
+-------------------------------------------------------------------------------
+                                 2.0400   data required time
+                                -2.9353   data arrival time
+-------------------------------------------------------------------------------
+                                -0.8954   slack (VIOLATED)
+
+
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _512_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0024    0.8953 ^ _378_/A (sky130_fd_sc_hd__nand2_1)
+   0.0089    0.1435    0.1710    1.0662 v _378_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1435    0.0000    1.0663 v _384_/C (sky130_fd_sc_hd__maj3_1)
+   0.0098    0.1002    0.4246    1.4909 v _384_/X (sky130_fd_sc_hd__maj3_1)
+             0.1002    0.0002    1.4910 v _390_/B (sky130_fd_sc_hd__xor3_1)
+   0.0083    0.0970    0.4036    1.8947 v _390_/X (sky130_fd_sc_hd__xor3_1)
+             0.0970    0.0001    1.8948 v _392_/B (sky130_fd_sc_hd__xor2_1)
+   0.0066    0.0695    0.1737    2.0685 v _392_/X (sky130_fd_sc_hd__xor2_1)
+             0.0695    0.0000    2.0685 v _395_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0057    0.0448    0.1491    2.2175 v _395_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.0448    0.0001    2.2176 v _409_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0101    0.0671    0.1983    2.4159 v _409_/X (sky130_fd_sc_hd__o21a_1)
+             0.0671    0.0001    2.4160 v _424_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0100    0.0668    0.2066    2.6226 v _424_/X (sky130_fd_sc_hd__o21a_1)
+             0.0668    0.0001    2.6227 v _426_/A (sky130_fd_sc_hd__nor2_1)
+   0.0034    0.0857    0.1119    2.7346 ^ _426_/Y (sky130_fd_sc_hd__nor2_1)
+             0.0857    0.0000    2.7346 ^ _512_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 2.7346   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0019    2.0019   clock network delay (propagated)
+                       0.0000    2.0019   clock reconvergence pessimism
+                                 2.0019 ^ _512_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0365    2.0384   library setup time
+                                 2.0384   data required time
+-------------------------------------------------------------------------------
+                                 2.0384   data required time
+                                -2.7346   data arrival time
+-------------------------------------------------------------------------------
+                                -0.6963   slack (VIOLATED)
+
+
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _511_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0024    0.8953 ^ _378_/A (sky130_fd_sc_hd__nand2_1)
+   0.0089    0.1435    0.1710    1.0662 v _378_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1435    0.0000    1.0663 v _384_/C (sky130_fd_sc_hd__maj3_1)
+   0.0098    0.1002    0.4246    1.4909 v _384_/X (sky130_fd_sc_hd__maj3_1)
+             0.1002    0.0002    1.4910 v _390_/B (sky130_fd_sc_hd__xor3_1)
+   0.0083    0.0970    0.4036    1.8947 v _390_/X (sky130_fd_sc_hd__xor3_1)
+             0.0970    0.0001    1.8948 v _392_/B (sky130_fd_sc_hd__xor2_1)
+   0.0066    0.0695    0.1737    2.0685 v _392_/X (sky130_fd_sc_hd__xor2_1)
+             0.0695    0.0000    2.0685 v _395_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0057    0.0448    0.1491    2.2175 v _395_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.0448    0.0001    2.2176 v _409_/A2 (sky130_fd_sc_hd__o21a_1)
+   0.0101    0.0671    0.1983    2.4159 v _409_/X (sky130_fd_sc_hd__o21a_1)
+             0.0671    0.0000    2.4159 v _411_/A (sky130_fd_sc_hd__nor2_1)
+   0.0038    0.0917    0.1167    2.5326 ^ _411_/Y (sky130_fd_sc_hd__nor2_1)
+             0.0917    0.0001    2.5326 ^ _511_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 2.5326   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0030    2.0030   clock network delay (propagated)
+                       0.0000    2.0030   clock reconvergence pessimism
+                                 2.0030 ^ _511_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0353    2.0383   library setup time
+                                 2.0383   data required time
+-------------------------------------------------------------------------------
+                                 2.0383   data required time
+                                -2.5326   data arrival time
+-------------------------------------------------------------------------------
+                                -0.4943   slack (VIOLATED)
+
+
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _510_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0024    0.8953 ^ _378_/A (sky130_fd_sc_hd__nand2_1)
+   0.0089    0.1435    0.1710    1.0662 v _378_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1435    0.0000    1.0663 v _384_/C (sky130_fd_sc_hd__maj3_1)
+   0.0098    0.1002    0.4246    1.4909 v _384_/X (sky130_fd_sc_hd__maj3_1)
+             0.1002    0.0002    1.4910 v _390_/B (sky130_fd_sc_hd__xor3_1)
+   0.0083    0.0970    0.4036    1.8947 v _390_/X (sky130_fd_sc_hd__xor3_1)
+             0.0970    0.0001    1.8948 v _392_/B (sky130_fd_sc_hd__xor2_1)
+   0.0071    0.1929    0.2015    2.0963 ^ _392_/X (sky130_fd_sc_hd__xor2_1)
+             0.1929    0.0000    2.0963 ^ _396_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0028    0.1176    0.1384    2.2347 ^ _396_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.1176    0.0000    2.2347 ^ _510_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 2.2347   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0034    2.0034   clock network delay (propagated)
+                       0.0000    2.0034   clock reconvergence pessimism
+                                 2.0034 ^ _510_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0302    2.0336   library setup time
+                                 2.0336   data required time
+-------------------------------------------------------------------------------
+                                 2.0336   data required time
+                                -2.2347   data arrival time
+-------------------------------------------------------------------------------
+                                -0.2011   slack (VIOLATED)
+
+
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _509_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0021    0.8950 ^ _368_/A (sky130_fd_sc_hd__and4_1)
+   0.0063    0.0890    0.2904    1.1854 ^ _368_/X (sky130_fd_sc_hd__and4_1)
+             0.0890    0.0001    1.1855 ^ _370_/A (sky130_fd_sc_hd__nor2_1)
+   0.0088    0.0681    0.0762    1.2617 v _370_/Y (sky130_fd_sc_hd__nor2_1)
+             0.0681    0.0001    1.2617 v _375_/A3 (sky130_fd_sc_hd__a31oi_1)
+   0.0068    0.2080    0.2244    1.4861 ^ _375_/Y (sky130_fd_sc_hd__a31oi_1)
+             0.2080    0.0000    1.4861 ^ _393_/A (sky130_fd_sc_hd__xnor3_1)
+   0.0085    0.0951    0.4685    1.9547 v _393_/X (sky130_fd_sc_hd__xnor3_1)
+             0.0951    0.0001    1.9548 v _477_/B (sky130_fd_sc_hd__xor2_1)
+   0.0033    0.1197    0.1483    2.1031 ^ _477_/X (sky130_fd_sc_hd__xor2_1)
+             0.1197    0.0000    2.1032 ^ _509_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 2.1032   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0040    2.0040   clock network delay (propagated)
+                       0.0000    2.0040   clock reconvergence pessimism
+                                 2.0040 ^ _509_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0298    2.0338   library setup time
+                                 2.0338   data required time
+-------------------------------------------------------------------------------
+                                 2.0338   data required time
+                                -2.1032   data arrival time
+-------------------------------------------------------------------------------
+                                -0.0693   slack (VIOLATED)
+
+
+Startpoint: _529_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _508_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Path Group: VCLK_STAGE_0
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0062    0.0062   clock network delay (propagated)
+             1.6041    0.0000    0.0062 ^ _529_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0556    0.4808    0.8867    0.8929 ^ _529_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.4808    0.0021    0.8950 ^ _368_/A (sky130_fd_sc_hd__and4_1)
+   0.0063    0.0890    0.2904    1.1854 ^ _368_/X (sky130_fd_sc_hd__and4_1)
+             0.0890    0.0001    1.1855 ^ _370_/A (sky130_fd_sc_hd__nor2_1)
+   0.0088    0.0681    0.0762    1.2617 v _370_/Y (sky130_fd_sc_hd__nor2_1)
+             0.0681    0.0001    1.2617 v _371_/B (sky130_fd_sc_hd__xnor2_1)
+   0.0050    0.0614    0.1396    1.4013 v _371_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.0614    0.0000    1.4013 v _372_/B (sky130_fd_sc_hd__and2_0)
+   0.0106    0.0942    0.2029    1.6042 v _372_/X (sky130_fd_sc_hd__and2_0)
+             0.0942    0.0000    1.6042 v _374_/A (sky130_fd_sc_hd__nor2_1)
+   0.0031    0.0845    0.1182    1.7225 ^ _374_/Y (sky130_fd_sc_hd__nor2_1)
+             0.0845    0.0000    1.7225 ^ _508_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 1.7225   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0040    2.0040   clock network delay (propagated)
+                       0.0000    2.0040   clock reconvergence pessimism
+                                 2.0040 ^ _508_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0367    2.0407   library setup time
+                                 2.0407   data required time
+-------------------------------------------------------------------------------
+                                 2.0407   data required time
+                                -1.7225   data arrival time
+-------------------------------------------------------------------------------
+                                 0.3182   slack (MET)
+
+
+Startpoint: click_inst_1/_10_
+            (rising edge-triggered flip-flop clocked by VCLK_STAGE_1)
+Endpoint: click_inst_1/_10_
+          (rising edge-triggered flip-flop clocked by VCLK_STAGE_1)
+Path Group: VCLK_STAGE_1
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_1 (rise edge)
+                       0.9757    0.9757   clock network delay (propagated)
+             0.0716    0.0000    0.9757 ^ click_inst_1/_10_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0149    0.1408    0.4031    1.3789 ^ click_inst_1/_10_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.1408    0.0000    1.3789 ^ click_inst_1/_04_/A (sky130_fd_sc_hd__clkinv_1)
+   0.0037    0.0534    0.0858    1.4648 v click_inst_1/_04_/Y (sky130_fd_sc_hd__clkinv_1)
+             0.0534    0.0000    1.4648 v click_inst_1/_10_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 1.4648   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_1 (rise edge)
+                       0.9616    2.9616   clock network delay (propagated)
+                       0.0141    2.9757   clock reconvergence pessimism
+                                 2.9757 ^ click_inst_1/_10_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.1118    2.8639   library setup time
+                                 2.8639   data required time
+-------------------------------------------------------------------------------
+                                 2.8639   data required time
+                                -1.4648   data arrival time
+-------------------------------------------------------------------------------
+                                 1.3991   slack (MET)
+
+
+Startpoint: click_inst_1/_09_
+            (rising edge-triggered flip-flop clocked by VCLK_STAGE_1)
+Endpoint: click_inst_1/_09_
+          (rising edge-triggered flip-flop clocked by VCLK_STAGE_1)
+Path Group: VCLK_STAGE_1
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_1 (rise edge)
+                       0.9758    0.9758   clock network delay (propagated)
+             0.0716    0.0000    0.9758 ^ click_inst_1/_09_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0143    0.1358    0.3994    1.3751 ^ click_inst_1/_09_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.1358    0.0002    1.3753 ^ click_inst_1/_05_/A (sky130_fd_sc_hd__clkinv_1)
+   0.0030    0.0478    0.0784    1.4537 v click_inst_1/_05_/Y (sky130_fd_sc_hd__clkinv_1)
+             0.0478    0.0000    1.4538 v click_inst_1/_09_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 1.4538   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_1 (rise edge)
+                       0.9616    2.9616   clock network delay (propagated)
+                       0.0141    2.9758   clock reconvergence pessimism
+                                 2.9758 ^ click_inst_1/_09_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.1094    2.8663   library setup time
+                                 2.8663   data required time
+-------------------------------------------------------------------------------
+                                 2.8663   data required time
+                                -1.4538   data arrival time
+-------------------------------------------------------------------------------
+                                 1.4126   slack (MET)
+
+
+Startpoint: _502_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _493_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0058    0.0058   clock network delay (propagated)
+             1.6041    0.0000    0.0058 ^ _502_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0413    0.3599    0.8022    0.8080 ^ _502_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.3599    0.0016    0.8096 ^ _245_/A (sky130_fd_sc_hd__nand2_1)
+   0.0078    0.1185    0.1435    0.9530 v _245_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1185    0.0000    0.9531 v _251_/C (sky130_fd_sc_hd__maj3_1)
+   0.0070    0.0870    0.3976    1.3506 v _251_/X (sky130_fd_sc_hd__maj3_1)
+             0.0870    0.0001    1.3507 v _256_/A (sky130_fd_sc_hd__xor3_1)
+   0.0102    0.1051    0.4248    1.7755 v _256_/X (sky130_fd_sc_hd__xor3_1)
+             0.1051    0.0002    1.7756 v _261_/B (sky130_fd_sc_hd__maj3_1)
+   0.0072    0.0907    0.3748    2.1505 v _261_/X (sky130_fd_sc_hd__maj3_1)
+             0.0907    0.0000    2.1505 v _272_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0078    0.2208    0.2391    2.3896 ^ _272_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.2208    0.0000    2.3896 ^ _274_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0078    0.0874    0.1345    2.5240 v _274_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0874    0.0001    2.5241 v _290_/A (sky130_fd_sc_hd__maj3_1)
+   0.0063    0.0861    0.3816    2.9057 v _290_/X (sky130_fd_sc_hd__maj3_1)
+             0.0861    0.0000    2.9057 v _306_/A (sky130_fd_sc_hd__maj3_1)
+   0.0086    0.0954    0.3974    3.3032 v _306_/X (sky130_fd_sc_hd__maj3_1)
+             0.0954    0.0001    3.3032 v _325_/A (sky130_fd_sc_hd__maj3_1)
+   0.0093    0.0986    0.4044    3.7077 v _325_/X (sky130_fd_sc_hd__maj3_1)
+             0.0986    0.0001    3.7078 v _341_/A (sky130_fd_sc_hd__maj3_1)
+   0.0086    0.0956    0.4020    4.1098 v _341_/X (sky130_fd_sc_hd__maj3_1)
+             0.0956    0.0001    4.1099 v _353_/B (sky130_fd_sc_hd__maj3_1)
+   0.0083    0.0937    0.3801    4.4900 v _353_/X (sky130_fd_sc_hd__maj3_1)
+             0.0937    0.0001    4.4901 v _359_/B (sky130_fd_sc_hd__maj3_1)
+   0.0051    0.0767    0.3558    4.8459 v _359_/X (sky130_fd_sc_hd__maj3_1)
+             0.0767    0.0001    4.8460 v _362_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0032    0.1229    0.1628    5.0087 ^ _362_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.1229    0.0000    5.0088 ^ _493_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 5.0088   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1042    4.1042   clock network delay (propagated)
+                       0.0000    4.1042   clock reconvergence pessimism
+                                 4.1042 ^ _493_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.0010    4.1032   library setup time
+                                 4.1032   data required time
+-------------------------------------------------------------------------------
+                                 4.1032   data required time
+                                -5.0088   data arrival time
+-------------------------------------------------------------------------------
+                                -0.9056   slack (VIOLATED)
+
+
+Startpoint: _502_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _492_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0058    0.0058   clock network delay (propagated)
+             1.6041    0.0000    0.0058 ^ _502_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0413    0.3599    0.8022    0.8080 ^ _502_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.3599    0.0016    0.8096 ^ _245_/A (sky130_fd_sc_hd__nand2_1)
+   0.0078    0.1185    0.1435    0.9530 v _245_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1185    0.0000    0.9531 v _251_/C (sky130_fd_sc_hd__maj3_1)
+   0.0070    0.0870    0.3976    1.3506 v _251_/X (sky130_fd_sc_hd__maj3_1)
+             0.0870    0.0001    1.3507 v _256_/A (sky130_fd_sc_hd__xor3_1)
+   0.0102    0.1051    0.4248    1.7755 v _256_/X (sky130_fd_sc_hd__xor3_1)
+             0.1051    0.0002    1.7756 v _261_/B (sky130_fd_sc_hd__maj3_1)
+   0.0072    0.0907    0.3748    2.1505 v _261_/X (sky130_fd_sc_hd__maj3_1)
+             0.0907    0.0000    2.1505 v _272_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0078    0.2208    0.2391    2.3896 ^ _272_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.2208    0.0000    2.3896 ^ _274_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0078    0.0874    0.1345    2.5240 v _274_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0874    0.0001    2.5241 v _290_/A (sky130_fd_sc_hd__maj3_1)
+   0.0063    0.0861    0.3816    2.9057 v _290_/X (sky130_fd_sc_hd__maj3_1)
+             0.0861    0.0000    2.9057 v _306_/A (sky130_fd_sc_hd__maj3_1)
+   0.0086    0.0954    0.3974    3.3032 v _306_/X (sky130_fd_sc_hd__maj3_1)
+             0.0954    0.0001    3.3032 v _325_/A (sky130_fd_sc_hd__maj3_1)
+   0.0093    0.0986    0.4044    3.7077 v _325_/X (sky130_fd_sc_hd__maj3_1)
+             0.0986    0.0001    3.7078 v _341_/A (sky130_fd_sc_hd__maj3_1)
+   0.0086    0.0956    0.4020    4.1098 v _341_/X (sky130_fd_sc_hd__maj3_1)
+             0.0956    0.0001    4.1099 v _353_/B (sky130_fd_sc_hd__maj3_1)
+   0.0083    0.0937    0.3801    4.4900 v _353_/X (sky130_fd_sc_hd__maj3_1)
+             0.0937    0.0001    4.4901 v _358_/A (sky130_fd_sc_hd__xor2_1)
+   0.0035    0.0649    0.1761    4.6662 v _358_/X (sky130_fd_sc_hd__xor2_1)
+             0.0649    0.0000    4.6662 v _492_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 4.6662   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1042    4.1042   clock network delay (propagated)
+                       0.0000    4.1042   clock reconvergence pessimism
+                                 4.1042 ^ _492_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.0017    4.1025   library setup time
+                                 4.1025   data required time
+-------------------------------------------------------------------------------
+                                 4.1025   data required time
+                                -4.6662   data arrival time
+-------------------------------------------------------------------------------
+                                -0.5638   slack (VIOLATED)
+
+
+Startpoint: _502_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _491_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0058    0.0058   clock network delay (propagated)
+             1.6041    0.0000    0.0058 ^ _502_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0413    0.3599    0.8022    0.8080 ^ _502_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.3599    0.0016    0.8096 ^ _245_/A (sky130_fd_sc_hd__nand2_1)
+   0.0078    0.1185    0.1435    0.9530 v _245_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1185    0.0000    0.9531 v _251_/C (sky130_fd_sc_hd__maj3_1)
+   0.0070    0.0870    0.3976    1.3506 v _251_/X (sky130_fd_sc_hd__maj3_1)
+             0.0870    0.0001    1.3507 v _256_/A (sky130_fd_sc_hd__xor3_1)
+   0.0102    0.1051    0.4248    1.7755 v _256_/X (sky130_fd_sc_hd__xor3_1)
+             0.1051    0.0002    1.7756 v _261_/B (sky130_fd_sc_hd__maj3_1)
+   0.0072    0.0907    0.3748    2.1505 v _261_/X (sky130_fd_sc_hd__maj3_1)
+             0.0907    0.0000    2.1505 v _272_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0078    0.2208    0.2391    2.3896 ^ _272_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.2208    0.0000    2.3896 ^ _274_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0078    0.0874    0.1345    2.5240 v _274_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0874    0.0001    2.5241 v _290_/A (sky130_fd_sc_hd__maj3_1)
+   0.0063    0.0861    0.3816    2.9057 v _290_/X (sky130_fd_sc_hd__maj3_1)
+             0.0861    0.0000    2.9057 v _306_/A (sky130_fd_sc_hd__maj3_1)
+   0.0086    0.0954    0.3974    3.3032 v _306_/X (sky130_fd_sc_hd__maj3_1)
+             0.0954    0.0001    3.3032 v _325_/A (sky130_fd_sc_hd__maj3_1)
+   0.0093    0.0986    0.4044    3.7077 v _325_/X (sky130_fd_sc_hd__maj3_1)
+             0.0986    0.0001    3.7078 v _341_/A (sky130_fd_sc_hd__maj3_1)
+   0.0086    0.0956    0.4020    4.1098 v _341_/X (sky130_fd_sc_hd__maj3_1)
+             0.0956    0.0001    4.1099 v _352_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0045    0.1477    0.1903    4.3002 ^ _352_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.1477    0.0001    4.3003 ^ _491_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 4.3003   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1042    4.1042   clock network delay (propagated)
+                       0.0000    4.1042   clock reconvergence pessimism
+                                 4.1042 ^ _491_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.0061    4.0981   library setup time
+                                 4.0981   data required time
+-------------------------------------------------------------------------------
+                                 4.0981   data required time
+                                -4.3003   data arrival time
+-------------------------------------------------------------------------------
+                                -0.2022   slack (VIOLATED)
+
+
+Startpoint: _502_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _490_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0058    0.0058   clock network delay (propagated)
+             1.6041    0.0000    0.0058 ^ _502_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0413    0.3599    0.8022    0.8080 ^ _502_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.3599    0.0016    0.8096 ^ _245_/A (sky130_fd_sc_hd__nand2_1)
+   0.0078    0.1185    0.1435    0.9530 v _245_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1185    0.0000    0.9531 v _251_/C (sky130_fd_sc_hd__maj3_1)
+   0.0070    0.0870    0.3976    1.3506 v _251_/X (sky130_fd_sc_hd__maj3_1)
+             0.0870    0.0001    1.3507 v _256_/A (sky130_fd_sc_hd__xor3_1)
+   0.0102    0.1051    0.4248    1.7755 v _256_/X (sky130_fd_sc_hd__xor3_1)
+             0.1051    0.0002    1.7756 v _261_/B (sky130_fd_sc_hd__maj3_1)
+   0.0072    0.0907    0.3748    2.1505 v _261_/X (sky130_fd_sc_hd__maj3_1)
+             0.0907    0.0000    2.1505 v _272_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0078    0.2208    0.2391    2.3896 ^ _272_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.2208    0.0000    2.3896 ^ _274_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0078    0.0874    0.1345    2.5240 v _274_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0874    0.0001    2.5241 v _290_/A (sky130_fd_sc_hd__maj3_1)
+   0.0063    0.0861    0.3816    2.9057 v _290_/X (sky130_fd_sc_hd__maj3_1)
+             0.0861    0.0000    2.9057 v _306_/A (sky130_fd_sc_hd__maj3_1)
+   0.0086    0.0954    0.3974    3.3032 v _306_/X (sky130_fd_sc_hd__maj3_1)
+             0.0954    0.0001    3.3032 v _325_/A (sky130_fd_sc_hd__maj3_1)
+   0.0093    0.0986    0.4044    3.7077 v _325_/X (sky130_fd_sc_hd__maj3_1)
+             0.0986    0.0001    3.7078 v _340_/A (sky130_fd_sc_hd__xor2_1)
+   0.0053    0.1558    0.1983    3.9061 ^ _340_/X (sky130_fd_sc_hd__xor2_1)
+             0.1558    0.0001    3.9062 ^ _490_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.9062   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1042    4.1042   clock network delay (propagated)
+                       0.0000    4.1042   clock reconvergence pessimism
+                                 4.1042 ^ _490_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.0077    4.0965   library setup time
+                                 4.0965   data required time
+-------------------------------------------------------------------------------
+                                 4.0965   data required time
+                                -3.9062   data arrival time
+-------------------------------------------------------------------------------
+                                 0.1902   slack (MET)
+
+
+Startpoint: _502_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _489_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0058    0.0058   clock network delay (propagated)
+             1.6041    0.0000    0.0058 ^ _502_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0413    0.3599    0.8022    0.8080 ^ _502_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.3599    0.0016    0.8096 ^ _245_/A (sky130_fd_sc_hd__nand2_1)
+   0.0078    0.1185    0.1435    0.9530 v _245_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1185    0.0000    0.9531 v _251_/C (sky130_fd_sc_hd__maj3_1)
+   0.0070    0.0870    0.3976    1.3506 v _251_/X (sky130_fd_sc_hd__maj3_1)
+             0.0870    0.0001    1.3507 v _256_/A (sky130_fd_sc_hd__xor3_1)
+   0.0102    0.1051    0.4248    1.7755 v _256_/X (sky130_fd_sc_hd__xor3_1)
+             0.1051    0.0002    1.7756 v _261_/B (sky130_fd_sc_hd__maj3_1)
+   0.0072    0.0907    0.3748    2.1505 v _261_/X (sky130_fd_sc_hd__maj3_1)
+             0.0907    0.0000    2.1505 v _272_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0078    0.2208    0.2391    2.3896 ^ _272_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.2208    0.0000    2.3896 ^ _274_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0078    0.0874    0.1345    2.5240 v _274_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0874    0.0001    2.5241 v _290_/A (sky130_fd_sc_hd__maj3_1)
+   0.0063    0.0861    0.3816    2.9057 v _290_/X (sky130_fd_sc_hd__maj3_1)
+             0.0861    0.0000    2.9057 v _306_/A (sky130_fd_sc_hd__maj3_1)
+   0.0086    0.0954    0.3974    3.3032 v _306_/X (sky130_fd_sc_hd__maj3_1)
+             0.0954    0.0000    3.3032 v _324_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0032    0.1231    0.1704    3.4736 ^ _324_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.1231    0.0000    3.4737 ^ _489_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.4737   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1039    4.1039   clock network delay (propagated)
+                       0.0000    4.1039   clock reconvergence pessimism
+                                 4.1039 ^ _489_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.0011    4.1028   library setup time
+                                 4.1028   data required time
+-------------------------------------------------------------------------------
+                                 4.1028   data required time
+                                -3.4737   data arrival time
+-------------------------------------------------------------------------------
+                                 0.6291   slack (MET)
+
+
+Startpoint: _502_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _488_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0058    0.0058   clock network delay (propagated)
+             1.6041    0.0000    0.0058 ^ _502_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0413    0.3599    0.8022    0.8080 ^ _502_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.3599    0.0016    0.8096 ^ _245_/A (sky130_fd_sc_hd__nand2_1)
+   0.0078    0.1185    0.1435    0.9530 v _245_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1185    0.0000    0.9531 v _251_/C (sky130_fd_sc_hd__maj3_1)
+   0.0070    0.0870    0.3976    1.3506 v _251_/X (sky130_fd_sc_hd__maj3_1)
+             0.0870    0.0001    1.3507 v _256_/A (sky130_fd_sc_hd__xor3_1)
+   0.0102    0.1051    0.4248    1.7755 v _256_/X (sky130_fd_sc_hd__xor3_1)
+             0.1051    0.0002    1.7756 v _261_/B (sky130_fd_sc_hd__maj3_1)
+   0.0072    0.0907    0.3748    2.1505 v _261_/X (sky130_fd_sc_hd__maj3_1)
+             0.0907    0.0000    2.1505 v _272_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0078    0.2208    0.2391    2.3896 ^ _272_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.2208    0.0000    2.3896 ^ _274_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0078    0.0874    0.1345    2.5240 v _274_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0874    0.0001    2.5241 v _290_/A (sky130_fd_sc_hd__maj3_1)
+   0.0063    0.0861    0.3816    2.9057 v _290_/X (sky130_fd_sc_hd__maj3_1)
+             0.0861    0.0000    2.9057 v _305_/A (sky130_fd_sc_hd__xnor3_1)
+   0.0030    0.0698    0.3653    3.2711 v _305_/X (sky130_fd_sc_hd__xnor3_1)
+             0.0698    0.0000    3.2711 v _488_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.2711   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1039    4.1039   clock network delay (propagated)
+                       0.0000    4.1039   clock reconvergence pessimism
+                                 4.1039 ^ _488_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.0038    4.1000   library setup time
+                                 4.1000   data required time
+-------------------------------------------------------------------------------
+                                 4.1000   data required time
+                                -3.2711   data arrival time
+-------------------------------------------------------------------------------
+                                 0.8289   slack (MET)
+
+
+Startpoint: _502_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _487_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0058    0.0058   clock network delay (propagated)
+             1.6041    0.0000    0.0058 ^ _502_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0413    0.3599    0.8022    0.8080 ^ _502_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.3599    0.0016    0.8096 ^ _245_/A (sky130_fd_sc_hd__nand2_1)
+   0.0078    0.1185    0.1435    0.9530 v _245_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1185    0.0000    0.9531 v _251_/C (sky130_fd_sc_hd__maj3_1)
+   0.0070    0.0870    0.3976    1.3506 v _251_/X (sky130_fd_sc_hd__maj3_1)
+             0.0870    0.0001    1.3507 v _256_/A (sky130_fd_sc_hd__xor3_1)
+   0.0102    0.1051    0.4248    1.7755 v _256_/X (sky130_fd_sc_hd__xor3_1)
+             0.1051    0.0002    1.7756 v _261_/B (sky130_fd_sc_hd__maj3_1)
+   0.0072    0.0907    0.3748    2.1505 v _261_/X (sky130_fd_sc_hd__maj3_1)
+             0.0907    0.0000    2.1505 v _272_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0073    0.0780    0.1656    2.3161 v _272_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.0780    0.0000    2.3162 v _274_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0083    0.2055    0.2264    2.5426 ^ _274_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.2055    0.0001    2.5426 ^ _289_/A (sky130_fd_sc_hd__xnor3_1)
+   0.0034    0.0718    0.4276    2.9703 v _289_/X (sky130_fd_sc_hd__xnor3_1)
+             0.0718    0.0000    2.9703 v _487_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 2.9703   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1038    4.1038   clock network delay (propagated)
+                       0.0000    4.1038   clock reconvergence pessimism
+                                 4.1038 ^ _487_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.0046    4.0991   library setup time
+                                 4.0991   data required time
+-------------------------------------------------------------------------------
+                                 4.0991   data required time
+                                -2.9703   data arrival time
+-------------------------------------------------------------------------------
+                                 1.1288   slack (MET)
+
+
+Startpoint: click_inst_2/_5_
+            (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Endpoint: click_inst_2/_5_
+          (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1435    2.1435   clock network delay (propagated)
+             0.6964    0.0000    2.1435 ^ click_inst_2/_5_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0142    0.1345    0.5427    2.6862 ^ click_inst_2/_5_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.1345    0.0001    2.6862 ^ click_inst_2/_2_/A (sky130_fd_sc_hd__clkinv_1)
+   0.0031    0.0487    0.0796    2.7659 v click_inst_2/_2_/Y (sky130_fd_sc_hd__clkinv_1)
+             0.0487    0.0000    2.7659 v click_inst_2/_5_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 2.7659   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1015    4.1015   clock network delay (propagated)
+                       0.0420    4.1435   clock reconvergence pessimism
+                                 4.1435 ^ click_inst_2/_5_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0051    4.1486   library setup time
+                                 4.1486   data required time
+-------------------------------------------------------------------------------
+                                 4.1486   data required time
+                                -2.7659   data arrival time
+-------------------------------------------------------------------------------
+                                 1.3827   slack (MET)
+
+
+Startpoint: _502_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _486_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0058    0.0058   clock network delay (propagated)
+             1.6041    0.0000    0.0058 ^ _502_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0413    0.3599    0.8022    0.8080 ^ _502_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.3599    0.0016    0.8096 ^ _245_/A (sky130_fd_sc_hd__nand2_1)
+   0.0078    0.1185    0.1435    0.9530 v _245_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1185    0.0000    0.9531 v _251_/C (sky130_fd_sc_hd__maj3_1)
+   0.0070    0.0870    0.3976    1.3506 v _251_/X (sky130_fd_sc_hd__maj3_1)
+             0.0870    0.0001    1.3507 v _256_/A (sky130_fd_sc_hd__xor3_1)
+   0.0102    0.1051    0.4248    1.7755 v _256_/X (sky130_fd_sc_hd__xor3_1)
+             0.1051    0.0002    1.7756 v _261_/B (sky130_fd_sc_hd__maj3_1)
+   0.0072    0.0907    0.3748    2.1505 v _261_/X (sky130_fd_sc_hd__maj3_1)
+             0.0907    0.0000    2.1505 v _272_/A (sky130_fd_sc_hd__xnor2_1)
+   0.0078    0.2208    0.2391    2.3896 ^ _272_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.2208    0.0000    2.3896 ^ _273_/B (sky130_fd_sc_hd__xor2_1)
+   0.0050    0.1492    0.1938    2.5833 ^ _273_/X (sky130_fd_sc_hd__xor2_1)
+             0.1492    0.0001    2.5835 ^ _486_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 2.5835   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1032    4.1032   clock network delay (propagated)
+                       0.0000    4.1032   clock reconvergence pessimism
+                                 4.1032 ^ _486_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                      -0.0064    4.0968   library setup time
+                                 4.0968   data required time
+-------------------------------------------------------------------------------
+                                 4.0968   data required time
+                                -2.5835   data arrival time
+-------------------------------------------------------------------------------
+                                 1.5134   slack (MET)
+
+
+Startpoint: _502_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_0)
+Endpoint: _485_ (rising edge-triggered flip-flop clocked by VCLK_STAGE_2)
+Path Group: VCLK_STAGE_2
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+                       0.0000    0.0000   clock VCLK_STAGE_0 (rise edge)
+                       0.0058    0.0058   clock network delay (propagated)
+             1.6041    0.0000    0.0058 ^ _502_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.0413    0.3599    0.8022    0.8080 ^ _502_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.3599    0.0016    0.8096 ^ _245_/A (sky130_fd_sc_hd__nand2_1)
+   0.0078    0.1185    0.1435    0.9530 v _245_/Y (sky130_fd_sc_hd__nand2_1)
+             0.1185    0.0000    0.9531 v _251_/C (sky130_fd_sc_hd__maj3_1)
+   0.0070    0.0870    0.3976    1.3506 v _251_/X (sky130_fd_sc_hd__maj3_1)
+             0.0870    0.0001    1.3507 v _256_/A (sky130_fd_sc_hd__xor3_1)
+   0.0102    0.1051    0.4248    1.7755 v _256_/X (sky130_fd_sc_hd__xor3_1)
+             0.1051    0.0002    1.7756 v _259_/B (sky130_fd_sc_hd__xnor3_1)
+   0.0086    0.0950    0.3904    2.1660 v _259_/X (sky130_fd_sc_hd__xnor3_1)
+             0.0950    0.0001    2.1661 v _363_/B (sky130_fd_sc_hd__xor2_1)
+   0.0036    0.0554    0.1590    2.3251 v _363_/X (sky130_fd_sc_hd__xor2_1)
+             0.0554    0.0000    2.3252 v _485_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 2.3252   data arrival time
+
+                       2.0000    2.0000   clock VCLK_STAGE_2 (rise edge)
+                       2.1039    4.1039   clock network delay (propagated)
+                       0.0000    4.1039   clock reconvergence pessimism
+                                 4.1039 ^ _485_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                       0.0023    4.1061   library setup time
+                                 4.1061   data required time
+-------------------------------------------------------------------------------
+                                 4.1061   data required time
+                                -2.3252   data arrival time
+-------------------------------------------------------------------------------
+                                 1.7809   slack (MET)
+
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             1.41e-03   1.05e-04   5.42e-10   1.52e-03  55.3%
+Combinational          5.11e-04   7.17e-04   8.22e-10   1.23e-03  44.7%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.92e-03   8.22e-04   1.36e-09   2.75e-03 100.0%
+                          70.1%      29.9%       0.0%

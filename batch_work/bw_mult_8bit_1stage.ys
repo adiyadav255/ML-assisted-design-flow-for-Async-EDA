@@ -1,0 +1,12 @@
+read_liberty -lib /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog click_cells.v
+read_verilog batch_work/bw_mult_8bit_1stage_async.v
+hierarchy -check -top bw_mult_8bit_1stage
+setattr -mod -set keep_hierarchy 1 click_source click_reg click_sink
+setattr -mod -set keep 1 click_source click_reg click_sink
+synth -top bw_mult_8bit_1stage
+dfflibmap -liberty /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+hilomap -singleton -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+opt_clean -purge
+write_verilog -noattr -noexpr batch_work/bw_mult_8bit_1stage_synth.v

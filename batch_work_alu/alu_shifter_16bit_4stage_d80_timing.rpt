@@ -1,0 +1,1090 @@
+OpenROAD f12e2f474102bfb875eeee57fb610d7d7de17770 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+[INFO ODB-0222] Reading LEF file: /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__min.tlef
+[INFO ODB-0223]     Created 14 technology layers
+[INFO ODB-0224]     Created 25 technology vias
+[INFO ODB-0226] Finished LEF file:  /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__min.tlef
+[INFO ODB-0222] Reading LEF file: /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef at line 2.
+
+[INFO ODB-0225]     Created 437 library cells
+[INFO ODB-0226] Finished LEF file:  /home/aditya-yadav/miniforge3/envs/eda/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef
+[WARNING IFP-0028] Core area lower left (4.000, 4.000) snapped to (4.140, 5.440).
+[INFO IFP-0001] Added 37 rows of 225 sites.
+Found 0 macro blocks.
+Using 1u default distance from corners.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0010] Tentative 0 to set up sections.
+[INFO PPL-0001] Number of slots          408
+[INFO PPL-0002] Number of I/O            57
+[INFO PPL-0003] Number of I/O w/sink     57
+[INFO PPL-0004] Number of I/O w/o sink   1
+[INFO PPL-0005] Slots per section        200
+[INFO PPL-0006] Slots increase factor    0.01
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 4195.24 um.
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: 460 2720
+[INFO GPL-0004] CoreAreaLxLy: 4140 5440
+[INFO GPL-0005] CoreAreaUxUy: 107640 106080
+[INFO GPL-0006] NumInstances: 772
+[INFO GPL-0007] NumPlaceInstances: 772
+[INFO GPL-0008] NumFixedInstances: 0
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 813
+[INFO GPL-0011] NumPins: 2604
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 111750 111750
+[INFO GPL-0014] CoreAreaLxLy: 4140 5440
+[INFO GPL-0015] CoreAreaUxUy: 107640 106080
+[INFO GPL-0016] CoreArea: 10416240000
+[INFO GPL-0017] NonPlaceInstsArea: 0
+[INFO GPL-0018] PlaceInstsArea: 7534726400
+[INFO GPL-0019] Util(%): 72.34
+[INFO GPL-0020] StdInstsArea: 7534726400
+[INFO GPL-0021] MacroInstsArea: 0
+[InitialPlace]  Iter: 1 CG residual: 0.00000006 HPWL: 10314425
+[InitialPlace]  Iter: 2 CG residual: 0.00000010 HPWL: 9426015
+[InitialPlace]  Iter: 3 CG residual: 0.00000010 HPWL: 9490678
+[InitialPlace]  Iter: 4 CG residual: 0.00000009 HPWL: 9580463
+[InitialPlace]  Iter: 5 CG residual: 0.00000010 HPWL: 9587690
+[INFO GPL-0031] FillerInit: NumGCells: 858
+[INFO GPL-0032] FillerInit: NumGNets: 813
+[INFO GPL-0033] FillerInit: NumGPins: 2604
+[INFO GPL-0023] TargetDensity: 0.80
+[INFO GPL-0024] AveragePlaceInstArea: 9760008
+[INFO GPL-0025] IdealBinArea: 12200010
+[INFO GPL-0026] IdealBinCnt: 853
+[INFO GPL-0027] TotalBinArea: 10416240000
+[INFO GPL-0028] BinCnt: 16 16
+[INFO GPL-0029] BinSize: 6469 6290
+[INFO GPL-0030] NumBins: 256
+[NesterovSolve] Iter: 1 overflow: 0.918801 HPWL: 3127988
+[NesterovSolve] Iter: 10 overflow: 0.877168 HPWL: 3508735
+[NesterovSolve] Iter: 20 overflow: 0.879347 HPWL: 3546282
+[NesterovSolve] Iter: 30 overflow: 0.885448 HPWL: 3561541
+[NesterovSolve] Iter: 40 overflow: 0.888998 HPWL: 3560871
+[NesterovSolve] Iter: 50 overflow: 0.889997 HPWL: 3552621
+[NesterovSolve] Iter: 60 overflow: 0.888388 HPWL: 3552440
+[NesterovSolve] Iter: 70 overflow: 0.886538 HPWL: 3553880
+[NesterovSolve] Iter: 80 overflow: 0.885249 HPWL: 3552533
+[NesterovSolve] Iter: 90 overflow: 0.884879 HPWL: 3552096
+[NesterovSolve] Iter: 100 overflow: 0.88459 HPWL: 3555034
+[NesterovSolve] Iter: 110 overflow: 0.883059 HPWL: 3561194
+[NesterovSolve] Iter: 120 overflow: 0.879998 HPWL: 3570265
+[NesterovSolve] Iter: 130 overflow: 0.877674 HPWL: 3582877
+[NesterovSolve] Iter: 140 overflow: 0.874141 HPWL: 3601864
+[NesterovSolve] Iter: 150 overflow: 0.869077 HPWL: 3631608
+[NesterovSolve] Iter: 160 overflow: 0.85405 HPWL: 3676271
+[NesterovSolve] Iter: 170 overflow: 0.840119 HPWL: 3757061
+[NesterovSolve] Iter: 180 overflow: 0.808543 HPWL: 3930609
+[NesterovSolve] Iter: 190 overflow: 0.768404 HPWL: 4144648
+[NesterovSolve] Iter: 200 overflow: 0.742936 HPWL: 4382298
+[NesterovSolve] Iter: 210 overflow: 0.71385 HPWL: 4762977
+[NesterovSolve] Iter: 220 overflow: 0.675328 HPWL: 5195834
+[NesterovSolve] Iter: 230 overflow: 0.636412 HPWL: 5561032
+[NesterovSolve] Iter: 240 overflow: 0.589531 HPWL: 5973925
+[NesterovSolve] Iter: 250 overflow: 0.550256 HPWL: 6425469
+[NesterovSolve] Iter: 260 overflow: 0.515939 HPWL: 6858203
+[NesterovSolve] Iter: 270 overflow: 0.474407 HPWL: 7284193
+[NesterovSolve] Iter: 280 overflow: 0.428494 HPWL: 7606584
+[NesterovSolve] Iter: 290 overflow: 0.384317 HPWL: 7847164
+[NesterovSolve] Iter: 300 overflow: 0.333603 HPWL: 7952147
+[NesterovSolve] Iter: 310 overflow: 0.292995 HPWL: 7988357
+[NesterovSolve] Iter: 320 overflow: 0.261127 HPWL: 8083796
+[NesterovSolve] Iter: 330 overflow: 0.2178 HPWL: 8131682
+[NesterovSolve] Iter: 340 overflow: 0.194143 HPWL: 8187688
+[NesterovSolve] Iter: 350 overflow: 0.163813 HPWL: 8278107
+[NesterovSolve] Iter: 360 overflow: 0.127538 HPWL: 8254063
+[NesterovSolve] Iter: 370 overflow: 0.10472 HPWL: 8249058
+[NesterovSolve] Finished with Overflow: 0.098807
+[WARNING DPL-0011] Could not find power special net.
+Placement Analysis
+---------------------------------
+total displacement       2829.5 u
+average displacement        3.7 u
+max displacement           11.8 u
+original HPWL            8310.4 u
+legalized HPWL          11766.7 u
+delta HPWL                   42 %
+
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                1000
+Number of layers:     13
+Number of macros:     437
+Number of vias:       25
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   alu_shifter_16bit_4stage
+Die area:                 ( 0 0 ) ( 111750 111750 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     772
+Number of terminals:      57
+Number of snets:          0
+Number of nets:           814
+
+[INFO DRT-0167] List of default vias:
+  Layer mcon
+    default via: L1M1_PR
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 51.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete licon.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] licon shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 22761.
+[INFO DRT-0033] mcon shape region query size = 0.
+[INFO DRT-0033] met1 shape region query size = 5024.
+[INFO DRT-0033] via shape region query size = 0.
+[INFO DRT-0033] met2 shape region query size = 1.
+[INFO DRT-0033] via2 shape region query size = 0.
+[INFO DRT-0033] met3 shape region query size = 56.
+[INFO DRT-0033] via3 shape region query size = 0.
+[INFO DRT-0033] met4 shape region query size = 0.
+[INFO DRT-0033] via4 shape region query size = 0.
+[INFO DRT-0033] met5 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 100 pins.
+[INFO DRT-0078]   Complete 197 pins.
+[INFO DRT-0081]   Complete 51 unique inst patterns.
+[INFO DRT-0084]   Complete 277 groups.
+#scanned instances     = 772
+#unique  instances     = 51
+#stdCellGenAp          = 1562
+#stdCellValidPlanarAp  = 8
+#stdCellValidViaAp     = 1230
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 2560
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:05, elapsed time = 00:00:02, memory = 121.30 (MB), peak = 161.15 (MB)
+[INFO DRT-0185] Post process initialize RPin region query.
+
+Generating GCell with size = 15 tracks, using layer li1 pitch  = 0.46
+li1 V Track-Pitch = 0.46000  line-2-Via Pitch = 0.34000
+met1 H Track-Pitch = 0.34000  line-2-Via Pitch = 0.32500
+met2 V Track-Pitch = 0.46000  line-2-Via Pitch = 0.34000
+met3 H Track-Pitch = 0.68000  line-2-Via Pitch = 0.61000
+met4 V Track-Pitch = 0.92000  line-2-Via Pitch = 0.61500
+met5 H Track-Pitch = 3.40000  line-2-Via Pitch = 3.11000
+
+initializing congestion map...
+
+start routing resource analysis ...
+
+             Routing   #Avail     #Track     #Total     %Gcell
+Layer      Direction    Track    Blocked      Gcell    Blocked
+--------------------------------------------------------------
+li1             V         243          0        256     69.92%
+met1            H         329          0        256      2.73%
+met2            V         243          0        256      0.00%
+met3            H         164          0        256      0.00%
+met4            V         121          0        256      0.00%
+met5            H          33          0        256      0.00%
+--------------------------------------------------------------
+Total                    1133      0.00%       1536     12.11%
+
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 121.66 (MB), peak = 161.15 (MB)
+
+
+generating net topology...
+done net topology...
+[INFO DRT-0032] FR_MASTERSLICE grObj region query size = 0.
+[INFO DRT-0032] licon grObj region query size = 0.
+[INFO DRT-0032] li1 grObj region query size = 1489.
+[INFO DRT-0032] mcon grObj region query size = 0.
+[INFO DRT-0032] met1 grObj region query size = 0.
+[INFO DRT-0032] via grObj region query size = 0.
+[INFO DRT-0032] met2 grObj region query size = 0.
+[INFO DRT-0032] via2 grObj region query size = 0.
+[INFO DRT-0032] met3 grObj region query size = 0.
+[INFO DRT-0032] via3 grObj region query size = 0.
+[INFO DRT-0032] met4 grObj region query size = 0.
+[INFO DRT-0032] via4 grObj region query size = 0.
+[INFO DRT-0032] met5 grObj region query size = 0.
+
+start reporting 2D congestion ...
+
+              #OverCon  %OverCon
+Direction        GCell     GCell
+--------------------------------
+    H               0     0.00%
+    V               0     0.00%
+worstConH:  96.88%
+worstConV:  52.63%
+
+
+start 0th optimization iteration ...
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 147.96 (MB), peak = 161.15 (MB)
+
+
+start 1st optimization iteration ...
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 147.98 (MB), peak = 161.15 (MB)
+
+
+start 2nd optimization iteration ...
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 147.98 (MB), peak = 161.15 (MB)
+
+
+start reporting 2D congestion ...
+
+              #OverCon  %OverCon
+Direction        GCell     GCell
+--------------------------------
+    H               0     0.00%
+    V               0     0.00%
+worstConH:  81.25%
+worstConV:  72.73%
+
+layer assignment...
+done layer assignment...
+
+start 0th optimization iteration ...
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 147.98 (MB), peak = 161.15 (MB)
+
+
+start reporting 3D congestion ...
+
+---------- li1 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- met1 ----------
+numOverConGCell: 18, %OverConGCell:   7.03%
+---------- met2 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- met3 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- met4 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- met5 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+
+[WARNING DRT-0203] dbGcellGrid already exists in db. Clearing existing dbGCellGrid.
+[INFO DRT-0151] Reading guide.
+
+Number of guides:     10464
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X -5 DO 16 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y -5 DO 16 STEP 6900 ;
+[INFO DRT-0026]   Complete 10000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete licon.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[WARNING DRT-0225] rst 9 pin not visited, fall back to feedthrough mode.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete licon (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] licon guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 1795.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 1415.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 761.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 247.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 46.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 17.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 2602 vertical wires in 1 frboxes and 1679 horizontal wires in 1 frboxes.
+[INFO DRT-0186] Done with 392 vertical wires in 1 frboxes and 385 horizontal wires in 1 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 155.92 (MB), peak = 161.15 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 155.92 (MB), peak = 161.15 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 180.89 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:02, memory = 193.15 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:02, memory = 193.15 (MB).
+    Completing 40% with 0 violations.
+    elapsed time = 00:00:02, memory = 193.15 (MB).
+    Completing 50% with 62 violations.
+    elapsed time = 00:00:03, memory = 194.89 (MB).
+    Completing 60% with 62 violations.
+    elapsed time = 00:00:09, memory = 207.34 (MB).
+    Completing 70% with 144 violations.
+    elapsed time = 00:00:10, memory = 215.05 (MB).
+    Completing 80% with 144 violations.
+    elapsed time = 00:00:37, memory = 239.05 (MB).
+    Completing 90% with 298 violations.
+    elapsed time = 00:00:52, memory = 239.05 (MB).
+    Completing 100% with 408 violations.
+    elapsed time = 00:00:52, memory = 239.05 (MB).
+[INFO DRT-0199]   Number of violations = 794.
+[INFO DRT-0267] cpu time = 00:00:56, elapsed time = 00:00:53, memory = 522.95 (MB), peak = 522.64 (MB)
+Total wire length = 15071 um.
+Total wire length on LAYER li1 = 185 um.
+Total wire length on LAYER met1 = 5483 um.
+Total wire length on LAYER met2 = 5841 um.
+Total wire length on LAYER met3 = 2935 um.
+Total wire length on LAYER met4 = 423 um.
+Total wire length on LAYER met5 = 202 um.
+Total number of vias = 5126.
+Up-via summary (total 5126):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2476
+           met1    2262
+           met2     345
+           met3      35
+           met4       8
+-----------------------
+                   5126
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 794 violations.
+    elapsed time = 00:00:00, memory = 522.95 (MB).
+    Completing 20% with 794 violations.
+    elapsed time = 00:00:00, memory = 525.08 (MB).
+    Completing 30% with 794 violations.
+    elapsed time = 00:00:00, memory = 525.08 (MB).
+    Completing 40% with 794 violations.
+    elapsed time = 00:00:01, memory = 525.08 (MB).
+    Completing 50% with 685 violations.
+    elapsed time = 00:00:02, memory = 536.96 (MB).
+    Completing 60% with 685 violations.
+    elapsed time = 00:00:06, memory = 537.73 (MB).
+    Completing 70% with 477 violations.
+    elapsed time = 00:00:08, memory = 537.73 (MB).
+    Completing 80% with 477 violations.
+    elapsed time = 00:00:11, memory = 537.73 (MB).
+    Completing 90% with 385 violations.
+    elapsed time = 00:00:24, memory = 537.73 (MB).
+    Completing 100% with 183 violations.
+    elapsed time = 00:00:24, memory = 537.73 (MB).
+[INFO DRT-0199]   Number of violations = 183.
+[INFO DRT-0267] cpu time = 00:00:29, elapsed time = 00:00:24, memory = 537.74 (MB), peak = 537.39 (MB)
+Total wire length = 14742 um.
+Total wire length on LAYER li1 = 123 um.
+Total wire length on LAYER met1 = 5311 um.
+Total wire length on LAYER met2 = 5806 um.
+Total wire length on LAYER met3 = 2903 um.
+Total wire length on LAYER met4 = 400 um.
+Total wire length on LAYER met5 = 197 um.
+Total number of vias = 5072.
+Up-via summary (total 5072):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2453
+           met1    2241
+           met2     338
+           met3      32
+           met4       8
+-----------------------
+                   5072
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 183 violations.
+    elapsed time = 00:00:00, memory = 537.74 (MB).
+    Completing 20% with 183 violations.
+    elapsed time = 00:00:00, memory = 537.74 (MB).
+    Completing 30% with 183 violations.
+    elapsed time = 00:00:00, memory = 541.87 (MB).
+    Completing 40% with 183 violations.
+    elapsed time = 00:00:05, memory = 555.59 (MB).
+    Completing 50% with 183 violations.
+    elapsed time = 00:00:05, memory = 555.59 (MB).
+    Completing 60% with 183 violations.
+    elapsed time = 00:00:39, memory = 565.76 (MB).
+    Completing 70% with 177 violations.
+    elapsed time = 00:00:39, memory = 565.76 (MB).
+    Completing 80% with 177 violations.
+    elapsed time = 00:00:45, memory = 565.76 (MB).
+    Completing 90% with 157 violations.
+    elapsed time = 00:00:48, memory = 565.76 (MB).
+    Completing 100% with 180 violations.
+    elapsed time = 00:00:48, memory = 565.76 (MB).
+[INFO DRT-0199]   Number of violations = 180.
+[INFO DRT-0267] cpu time = 00:00:48, elapsed time = 00:00:48, memory = 565.76 (MB), peak = 588.27 (MB)
+Total wire length = 14537 um.
+Total wire length on LAYER li1 = 116 um.
+Total wire length on LAYER met1 = 5280 um.
+Total wire length on LAYER met2 = 5732 um.
+Total wire length on LAYER met3 = 2789 um.
+Total wire length on LAYER met4 = 417 um.
+Total wire length on LAYER met5 = 200 um.
+Total number of vias = 5043.
+Up-via summary (total 5043):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2456
+           met1    2230
+           met2     317
+           met3      32
+           met4       8
+-----------------------
+                   5043
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 180 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 20% with 180 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 30% with 180 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 40% with 180 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 50% with 168 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 60% with 168 violations.
+    elapsed time = 00:00:37, memory = 565.76 (MB).
+    Completing 70% with 161 violations.
+    elapsed time = 00:00:37, memory = 565.76 (MB).
+    Completing 80% with 161 violations.
+    elapsed time = 00:01:00, memory = 565.76 (MB).
+    Completing 90% with 71 violations.
+    elapsed time = 00:01:06, memory = 565.76 (MB).
+    Completing 100% with 28 violations.
+    elapsed time = 00:01:06, memory = 565.76 (MB).
+[INFO DRT-0199]   Number of violations = 28.
+[INFO DRT-0267] cpu time = 00:01:06, elapsed time = 00:01:06, memory = 565.76 (MB), peak = 588.27 (MB)
+Total wire length = 14472 um.
+Total wire length on LAYER li1 = 71 um.
+Total wire length on LAYER met1 = 5094 um.
+Total wire length on LAYER met2 = 5709 um.
+Total wire length on LAYER met3 = 2952 um.
+Total wire length on LAYER met4 = 443 um.
+Total wire length on LAYER met5 = 200 um.
+Total number of vias = 5127.
+Up-via summary (total 5127):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2437
+           met1    2243
+           met2     399
+           met3      40
+           met4       8
+-----------------------
+                   5127
+
+
+[INFO DRT-0195] Start 4th optimization iteration.
+    Completing 10% with 28 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 20% with 28 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 30% with 28 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 40% with 28 violations.
+    elapsed time = 00:00:05, memory = 565.76 (MB).
+    Completing 50% with 28 violations.
+    elapsed time = 00:00:05, memory = 565.76 (MB).
+    Completing 60% with 28 violations.
+    elapsed time = 00:00:25, memory = 565.76 (MB).
+    Completing 70% with 20 violations.
+    elapsed time = 00:00:25, memory = 565.76 (MB).
+    Completing 80% with 20 violations.
+    elapsed time = 00:00:26, memory = 565.76 (MB).
+    Completing 90% with 10 violations.
+    elapsed time = 00:00:28, memory = 565.76 (MB).
+    Completing 100% with 6 violations.
+    elapsed time = 00:00:28, memory = 565.76 (MB).
+[INFO DRT-0199]   Number of violations = 6.
+[INFO DRT-0267] cpu time = 00:00:29, elapsed time = 00:00:29, memory = 565.76 (MB), peak = 588.27 (MB)
+Total wire length = 14465 um.
+Total wire length on LAYER li1 = 71 um.
+Total wire length on LAYER met1 = 5122 um.
+Total wire length on LAYER met2 = 5711 um.
+Total wire length on LAYER met3 = 2915 um.
+Total wire length on LAYER met4 = 443 um.
+Total wire length on LAYER met5 = 200 um.
+Total number of vias = 5118.
+Up-via summary (total 5118):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2437
+           met1    2242
+           met2     391
+           met3      40
+           met4       8
+-----------------------
+                   5118
+
+
+[INFO DRT-0195] Start 5th optimization iteration.
+    Completing 10% with 6 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 20% with 6 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 30% with 6 violations.
+    elapsed time = 00:00:00, memory = 565.76 (MB).
+    Completing 40% with 6 violations.
+    elapsed time = 00:00:02, memory = 565.76 (MB).
+    Completing 50% with 5 violations.
+    elapsed time = 00:00:02, memory = 565.76 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:00:03, memory = 565.76 (MB).
+    Completing 70% with 0 violations.
+    elapsed time = 00:00:03, memory = 565.76 (MB).
+    Completing 80% with 0 violations.
+    elapsed time = 00:00:03, memory = 565.76 (MB).
+    Completing 90% with 0 violations.
+    elapsed time = 00:00:03, memory = 565.76 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:03, memory = 565.76 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:03, memory = 565.76 (MB), peak = 588.27 (MB)
+Total wire length = 14458 um.
+Total wire length on LAYER li1 = 71 um.
+Total wire length on LAYER met1 = 5110 um.
+Total wire length on LAYER met2 = 5706 um.
+Total wire length on LAYER met3 = 2925 um.
+Total wire length on LAYER met4 = 443 um.
+Total wire length on LAYER met5 = 200 um.
+Total number of vias = 5120.
+Up-via summary (total 5120):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2437
+           met1    2242
+           met2     393
+           met3      40
+           met4       8
+-----------------------
+                   5120
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 14458 um.
+Total wire length on LAYER li1 = 71 um.
+Total wire length on LAYER met1 = 5110 um.
+Total wire length on LAYER met2 = 5706 um.
+Total wire length on LAYER met3 = 2925 um.
+Total wire length on LAYER met4 = 443 um.
+Total wire length on LAYER met5 = 200 um.
+Total number of vias = 5120.
+Up-via summary (total 5120):.
+
+-----------------------
+ FR_MASTERSLICE       0
+            li1    2437
+           met1    2242
+           met2     393
+           met3      40
+           met4       8
+-----------------------
+                   5120
+
+
+[INFO DRT-0267] cpu time = 00:03:54, elapsed time = 00:03:45, memory = 565.76 (MB), peak = 588.27 (MB)
+
+[INFO DRT-0180] Post processing.
+[WARNING STA-0013] generated clock VCLK_STAGE_1 source pin click_inst_1/_08_/X missing paths from master clock VCLK_STAGE_0.
+[WARNING STA-0013] generated clock VCLK_STAGE_2 source pin click_inst_2/_08_/X missing paths from master clock VCLK_STAGE_1.
+[WARNING STA-0013] generated clock VCLK_STAGE_3 source pin click_inst_3/_08_/X missing paths from master clock VCLK_STAGE_2.
+[WARNING STA-0013] generated clock VCLK_STAGE_4 source pin click_inst_4/_4_/X missing paths from master clock VCLK_STAGE_3.
+Startpoint: _1106_/Q (internal pin)
+Endpoint: _1105_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0053    0.0000    0.0000    0.0000 ^ _1106_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0000    0.0000    0.0000 ^ _0653_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0089    0.1933    0.1833    0.1833 ^ _0653_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.1933    0.0000    0.1833 ^ _0678_/B (sky130_fd_sc_hd__nor3b_1)
+   0.0102    0.0801    0.1132    0.2965 v _0678_/Y (sky130_fd_sc_hd__nor3b_1)
+             0.0801    0.0002    0.2966 v _0696_/C (sky130_fd_sc_hd__maj3_1)
+   0.0095    0.1001    0.4025    0.6991 v _0696_/X (sky130_fd_sc_hd__maj3_1)
+             0.1001    0.0002    0.6993 v _0711_/C (sky130_fd_sc_hd__maj3_1)
+   0.0091    0.0974    0.4065    1.1058 v _0711_/X (sky130_fd_sc_hd__maj3_1)
+             0.0974    0.0000    1.1058 v _0729_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0964    0.4048    1.5106 v _0729_/X (sky130_fd_sc_hd__maj3_1)
+             0.0964    0.0001    1.5107 v _0747_/C (sky130_fd_sc_hd__maj3_1)
+   0.0099    0.1009    0.4093    1.9201 v _0747_/X (sky130_fd_sc_hd__maj3_1)
+             0.1009    0.0001    1.9201 v _0767_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0963    0.4055    2.3257 v _0767_/X (sky130_fd_sc_hd__maj3_1)
+             0.0963    0.0001    2.3258 v _0781_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4058    2.7316 v _0781_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0000    2.7316 v _0799_/C (sky130_fd_sc_hd__maj3_1)
+   0.0110    0.1065    0.4151    3.1468 v _0799_/X (sky130_fd_sc_hd__maj3_1)
+             0.1065    0.0002    3.1470 v _0816_/C (sky130_fd_sc_hd__maj3_1)
+   0.0094    0.0988    0.4098    3.5567 v _0816_/X (sky130_fd_sc_hd__maj3_1)
+             0.0988    0.0001    3.5568 v _0833_/C (sky130_fd_sc_hd__maj3_1)
+   0.0088    0.0960    0.4045    3.9614 v _0833_/X (sky130_fd_sc_hd__maj3_1)
+             0.0960    0.0000    3.9614 v _0850_/C (sky130_fd_sc_hd__maj3_1)
+   0.0096    0.0999    0.4080    4.3694 v _0850_/X (sky130_fd_sc_hd__maj3_1)
+             0.0999    0.0001    4.3695 v _0867_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4067    4.7762 v _0867_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0001    4.7763 v _0884_/C (sky130_fd_sc_hd__maj3_1)
+   0.0100    0.1013    0.4100    5.1863 v _0884_/X (sky130_fd_sc_hd__maj3_1)
+             0.1013    0.0001    5.1864 v _0899_/C (sky130_fd_sc_hd__maj3_1)
+   0.0085    0.0947    0.4033    5.5897 v _0899_/X (sky130_fd_sc_hd__maj3_1)
+             0.0947    0.0001    5.5898 v _0918_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0050    0.2017    0.2049    5.7947 ^ _0918_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.2017    0.0000    5.7947 ^ _0919_/B (sky130_fd_sc_hd__xnor2_1)
+   0.0034    0.1277    0.1462    5.9409 ^ _0919_/Y (sky130_fd_sc_hd__xnor2_1)
+             0.1277    0.0000    5.9410 ^ _0920_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0019    0.1860    0.0761    6.0170 v _0920_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.1860    0.0000    6.0170 v _0924_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0061    0.2360    0.2637    6.2808 ^ _0924_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.2360    0.0001    6.2809 ^ _1105_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 6.2809   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Startpoint: _1106_/Q (internal pin)
+Endpoint: _1104_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0053    0.0000    0.0000    0.0000 ^ _1106_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0000    0.0000    0.0000 ^ _0653_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0089    0.1933    0.1833    0.1833 ^ _0653_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.1933    0.0000    0.1833 ^ _0678_/B (sky130_fd_sc_hd__nor3b_1)
+   0.0102    0.0801    0.1132    0.2965 v _0678_/Y (sky130_fd_sc_hd__nor3b_1)
+             0.0801    0.0002    0.2966 v _0696_/C (sky130_fd_sc_hd__maj3_1)
+   0.0095    0.1001    0.4025    0.6991 v _0696_/X (sky130_fd_sc_hd__maj3_1)
+             0.1001    0.0002    0.6993 v _0711_/C (sky130_fd_sc_hd__maj3_1)
+   0.0091    0.0974    0.4065    1.1058 v _0711_/X (sky130_fd_sc_hd__maj3_1)
+             0.0974    0.0000    1.1058 v _0729_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0964    0.4048    1.5106 v _0729_/X (sky130_fd_sc_hd__maj3_1)
+             0.0964    0.0001    1.5107 v _0747_/C (sky130_fd_sc_hd__maj3_1)
+   0.0099    0.1009    0.4093    1.9201 v _0747_/X (sky130_fd_sc_hd__maj3_1)
+             0.1009    0.0001    1.9201 v _0767_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0963    0.4055    2.3257 v _0767_/X (sky130_fd_sc_hd__maj3_1)
+             0.0963    0.0001    2.3258 v _0781_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4058    2.7316 v _0781_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0000    2.7316 v _0799_/C (sky130_fd_sc_hd__maj3_1)
+   0.0110    0.1065    0.4151    3.1468 v _0799_/X (sky130_fd_sc_hd__maj3_1)
+             0.1065    0.0002    3.1470 v _0816_/C (sky130_fd_sc_hd__maj3_1)
+   0.0094    0.0988    0.4098    3.5567 v _0816_/X (sky130_fd_sc_hd__maj3_1)
+             0.0988    0.0001    3.5568 v _0833_/C (sky130_fd_sc_hd__maj3_1)
+   0.0088    0.0960    0.4045    3.9614 v _0833_/X (sky130_fd_sc_hd__maj3_1)
+             0.0960    0.0000    3.9614 v _0850_/C (sky130_fd_sc_hd__maj3_1)
+   0.0096    0.0999    0.4080    4.3694 v _0850_/X (sky130_fd_sc_hd__maj3_1)
+             0.0999    0.0001    4.3695 v _0867_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4067    4.7762 v _0867_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0001    4.7763 v _0884_/C (sky130_fd_sc_hd__maj3_1)
+   0.0100    0.1013    0.4100    5.1863 v _0884_/X (sky130_fd_sc_hd__maj3_1)
+             0.1013    0.0001    5.1864 v _0899_/C (sky130_fd_sc_hd__maj3_1)
+   0.0085    0.0947    0.4033    5.5897 v _0899_/X (sky130_fd_sc_hd__maj3_1)
+             0.0947    0.0001    5.5898 v _0901_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0038    0.1431    0.1697    5.7595 ^ _0901_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.1431    0.0000    5.7595 ^ _0906_/B (sky130_fd_sc_hd__nor3_1)
+   0.0028    0.3087    0.0687    5.8282 v _0906_/Y (sky130_fd_sc_hd__nor3_1)
+             0.3087    0.0000    5.8282 v _0907_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0075    0.2054    0.2806    6.1088 ^ _0907_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.2054    0.0003    6.1091 ^ _1104_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 6.1091   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Startpoint: _1106_/Q (internal pin)
+Endpoint: _1103_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0053    0.0000    0.0000    0.0000 ^ _1106_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0000    0.0000    0.0000 ^ _0653_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0089    0.1933    0.1833    0.1833 ^ _0653_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.1933    0.0000    0.1833 ^ _0678_/B (sky130_fd_sc_hd__nor3b_1)
+   0.0102    0.0801    0.1132    0.2965 v _0678_/Y (sky130_fd_sc_hd__nor3b_1)
+             0.0801    0.0002    0.2966 v _0696_/C (sky130_fd_sc_hd__maj3_1)
+   0.0095    0.1001    0.4025    0.6991 v _0696_/X (sky130_fd_sc_hd__maj3_1)
+             0.1001    0.0002    0.6993 v _0711_/C (sky130_fd_sc_hd__maj3_1)
+   0.0091    0.0974    0.4065    1.1058 v _0711_/X (sky130_fd_sc_hd__maj3_1)
+             0.0974    0.0000    1.1058 v _0729_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0964    0.4048    1.5106 v _0729_/X (sky130_fd_sc_hd__maj3_1)
+             0.0964    0.0001    1.5107 v _0747_/C (sky130_fd_sc_hd__maj3_1)
+   0.0099    0.1009    0.4093    1.9201 v _0747_/X (sky130_fd_sc_hd__maj3_1)
+             0.1009    0.0001    1.9201 v _0767_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0963    0.4055    2.3257 v _0767_/X (sky130_fd_sc_hd__maj3_1)
+             0.0963    0.0001    2.3258 v _0781_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4058    2.7316 v _0781_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0000    2.7316 v _0799_/C (sky130_fd_sc_hd__maj3_1)
+   0.0110    0.1065    0.4151    3.1468 v _0799_/X (sky130_fd_sc_hd__maj3_1)
+             0.1065    0.0002    3.1470 v _0816_/C (sky130_fd_sc_hd__maj3_1)
+   0.0094    0.0988    0.4098    3.5567 v _0816_/X (sky130_fd_sc_hd__maj3_1)
+             0.0988    0.0001    3.5568 v _0833_/C (sky130_fd_sc_hd__maj3_1)
+   0.0088    0.0960    0.4045    3.9614 v _0833_/X (sky130_fd_sc_hd__maj3_1)
+             0.0960    0.0000    3.9614 v _0850_/C (sky130_fd_sc_hd__maj3_1)
+   0.0096    0.0999    0.4080    4.3694 v _0850_/X (sky130_fd_sc_hd__maj3_1)
+             0.0999    0.0001    4.3695 v _0867_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4067    4.7762 v _0867_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0001    4.7763 v _0884_/C (sky130_fd_sc_hd__maj3_1)
+   0.0100    0.1013    0.4100    5.1863 v _0884_/X (sky130_fd_sc_hd__maj3_1)
+             0.1013    0.0001    5.1864 v _0885_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0043    0.1726    0.1927    5.3792 ^ _0885_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.1726    0.0001    5.3792 ^ _0886_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0030    0.0780    0.0608    5.4401 v _0886_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0780    0.0000    5.4401 v _0891_/B (sky130_fd_sc_hd__nor3_1)
+   0.0045    0.2040    0.2079    5.6480 ^ _0891_/Y (sky130_fd_sc_hd__nor3_1)
+             0.2040    0.0001    5.6481 ^ _0892_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0080    0.3996    0.0962    5.7443 v _0892_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.3996    0.0003    5.7446 v _1103_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 5.7446   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Startpoint: _1106_/Q (internal pin)
+Endpoint: _1102_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0053    0.0000    0.0000    0.0000 ^ _1106_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0000    0.0000    0.0000 ^ _0653_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0089    0.1933    0.1833    0.1833 ^ _0653_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.1933    0.0000    0.1833 ^ _0678_/B (sky130_fd_sc_hd__nor3b_1)
+   0.0102    0.0801    0.1132    0.2965 v _0678_/Y (sky130_fd_sc_hd__nor3b_1)
+             0.0801    0.0002    0.2966 v _0696_/C (sky130_fd_sc_hd__maj3_1)
+   0.0095    0.1001    0.4025    0.6991 v _0696_/X (sky130_fd_sc_hd__maj3_1)
+             0.1001    0.0002    0.6993 v _0711_/C (sky130_fd_sc_hd__maj3_1)
+   0.0091    0.0974    0.4065    1.1058 v _0711_/X (sky130_fd_sc_hd__maj3_1)
+             0.0974    0.0000    1.1058 v _0729_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0964    0.4048    1.5106 v _0729_/X (sky130_fd_sc_hd__maj3_1)
+             0.0964    0.0001    1.5107 v _0747_/C (sky130_fd_sc_hd__maj3_1)
+   0.0099    0.1009    0.4093    1.9201 v _0747_/X (sky130_fd_sc_hd__maj3_1)
+             0.1009    0.0001    1.9201 v _0767_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0963    0.4055    2.3257 v _0767_/X (sky130_fd_sc_hd__maj3_1)
+             0.0963    0.0001    2.3258 v _0781_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4058    2.7316 v _0781_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0000    2.7316 v _0799_/C (sky130_fd_sc_hd__maj3_1)
+   0.0110    0.1065    0.4151    3.1468 v _0799_/X (sky130_fd_sc_hd__maj3_1)
+             0.1065    0.0002    3.1470 v _0816_/C (sky130_fd_sc_hd__maj3_1)
+   0.0094    0.0988    0.4098    3.5567 v _0816_/X (sky130_fd_sc_hd__maj3_1)
+             0.0988    0.0001    3.5568 v _0833_/C (sky130_fd_sc_hd__maj3_1)
+   0.0088    0.0960    0.4045    3.9614 v _0833_/X (sky130_fd_sc_hd__maj3_1)
+             0.0960    0.0000    3.9614 v _0850_/C (sky130_fd_sc_hd__maj3_1)
+   0.0096    0.0999    0.4080    4.3694 v _0850_/X (sky130_fd_sc_hd__maj3_1)
+             0.0999    0.0001    4.3695 v _0867_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4067    4.7762 v _0867_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0001    4.7763 v _0868_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0039    0.1653    0.1812    4.9574 ^ _0868_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.1653    0.0001    4.9575 ^ _0869_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0040    0.0903    0.0669    5.0243 v _0869_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0903    0.0001    5.0244 v _0874_/B (sky130_fd_sc_hd__nor3_1)
+   0.0045    0.2035    0.2120    5.2364 ^ _0874_/Y (sky130_fd_sc_hd__nor3_1)
+             0.2035    0.0001    5.2364 ^ _0875_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0075    0.3926    0.0934    5.3298 v _0875_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.3926    0.0003    5.3301 v _1102_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 5.3301   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Startpoint: _1106_/Q (internal pin)
+Endpoint: _1101_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0053    0.0000    0.0000    0.0000 ^ _1106_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0000    0.0000    0.0000 ^ _0653_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0089    0.1933    0.1833    0.1833 ^ _0653_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.1933    0.0000    0.1833 ^ _0678_/B (sky130_fd_sc_hd__nor3b_1)
+   0.0102    0.0801    0.1132    0.2965 v _0678_/Y (sky130_fd_sc_hd__nor3b_1)
+             0.0801    0.0002    0.2966 v _0696_/C (sky130_fd_sc_hd__maj3_1)
+   0.0095    0.1001    0.4025    0.6991 v _0696_/X (sky130_fd_sc_hd__maj3_1)
+             0.1001    0.0002    0.6993 v _0711_/C (sky130_fd_sc_hd__maj3_1)
+   0.0091    0.0974    0.4065    1.1058 v _0711_/X (sky130_fd_sc_hd__maj3_1)
+             0.0974    0.0000    1.1058 v _0729_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0964    0.4048    1.5106 v _0729_/X (sky130_fd_sc_hd__maj3_1)
+             0.0964    0.0001    1.5107 v _0747_/C (sky130_fd_sc_hd__maj3_1)
+   0.0099    0.1009    0.4093    1.9201 v _0747_/X (sky130_fd_sc_hd__maj3_1)
+             0.1009    0.0001    1.9201 v _0767_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0963    0.4055    2.3257 v _0767_/X (sky130_fd_sc_hd__maj3_1)
+             0.0963    0.0001    2.3258 v _0781_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4058    2.7316 v _0781_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0000    2.7316 v _0799_/C (sky130_fd_sc_hd__maj3_1)
+   0.0110    0.1065    0.4151    3.1468 v _0799_/X (sky130_fd_sc_hd__maj3_1)
+             0.1065    0.0002    3.1470 v _0816_/C (sky130_fd_sc_hd__maj3_1)
+   0.0094    0.0988    0.4098    3.5567 v _0816_/X (sky130_fd_sc_hd__maj3_1)
+             0.0988    0.0001    3.5568 v _0833_/C (sky130_fd_sc_hd__maj3_1)
+   0.0088    0.0960    0.4045    3.9614 v _0833_/X (sky130_fd_sc_hd__maj3_1)
+             0.0960    0.0000    3.9614 v _0850_/C (sky130_fd_sc_hd__maj3_1)
+   0.0096    0.0999    0.4080    4.3694 v _0850_/X (sky130_fd_sc_hd__maj3_1)
+             0.0999    0.0001    4.3695 v _0851_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0044    0.1732    0.1926    4.5621 ^ _0851_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.1732    0.0001    4.5622 ^ _0852_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0027    0.0780    0.0594    4.6216 v _0852_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0780    0.0000    4.6216 v _0857_/B (sky130_fd_sc_hd__nor3_1)
+   0.0027    0.1651    0.1713    4.7929 ^ _0857_/Y (sky130_fd_sc_hd__nor3_1)
+             0.1651    0.0000    4.7929 ^ _0858_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0065    0.3798    0.0817    4.8745 v _0858_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.3798    0.0002    4.8747 v _1101_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 4.8747   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Startpoint: _1106_/Q (internal pin)
+Endpoint: _1100_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0053    0.0000    0.0000    0.0000 ^ _1106_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0000    0.0000    0.0000 ^ _0653_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0089    0.1933    0.1833    0.1833 ^ _0653_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.1933    0.0000    0.1833 ^ _0678_/B (sky130_fd_sc_hd__nor3b_1)
+   0.0102    0.0801    0.1132    0.2965 v _0678_/Y (sky130_fd_sc_hd__nor3b_1)
+             0.0801    0.0002    0.2966 v _0696_/C (sky130_fd_sc_hd__maj3_1)
+   0.0095    0.1001    0.4025    0.6991 v _0696_/X (sky130_fd_sc_hd__maj3_1)
+             0.1001    0.0002    0.6993 v _0711_/C (sky130_fd_sc_hd__maj3_1)
+   0.0091    0.0974    0.4065    1.1058 v _0711_/X (sky130_fd_sc_hd__maj3_1)
+             0.0974    0.0000    1.1058 v _0729_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0964    0.4048    1.5106 v _0729_/X (sky130_fd_sc_hd__maj3_1)
+             0.0964    0.0001    1.5107 v _0747_/C (sky130_fd_sc_hd__maj3_1)
+   0.0099    0.1009    0.4093    1.9201 v _0747_/X (sky130_fd_sc_hd__maj3_1)
+             0.1009    0.0001    1.9201 v _0767_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0963    0.4055    2.3257 v _0767_/X (sky130_fd_sc_hd__maj3_1)
+             0.0963    0.0001    2.3258 v _0781_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4058    2.7316 v _0781_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0000    2.7316 v _0799_/C (sky130_fd_sc_hd__maj3_1)
+   0.0110    0.1065    0.4151    3.1468 v _0799_/X (sky130_fd_sc_hd__maj3_1)
+             0.1065    0.0002    3.1470 v _0816_/C (sky130_fd_sc_hd__maj3_1)
+   0.0094    0.0988    0.4098    3.5567 v _0816_/X (sky130_fd_sc_hd__maj3_1)
+             0.0988    0.0001    3.5568 v _0833_/C (sky130_fd_sc_hd__maj3_1)
+   0.0088    0.0960    0.4045    3.9614 v _0833_/X (sky130_fd_sc_hd__maj3_1)
+             0.0960    0.0001    3.9614 v _0834_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0041    0.1651    0.1848    4.1462 ^ _0834_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.1651    0.0001    4.1463 ^ _0835_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0043    0.0911    0.0685    4.2148 v _0835_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0911    0.0001    4.2148 v _0840_/B (sky130_fd_sc_hd__nor3_1)
+   0.0043    0.1981    0.2076    4.4224 ^ _0840_/Y (sky130_fd_sc_hd__nor3_1)
+             0.1981    0.0001    4.4225 ^ _0841_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0037    0.3353    0.0690    4.4915 v _0841_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.3353    0.0000    4.4915 v _1100_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 4.4915   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Startpoint: _1106_/Q (internal pin)
+Endpoint: _1099_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0053    0.0000    0.0000    0.0000 ^ _1106_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0000    0.0000    0.0000 ^ _0653_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0089    0.1933    0.1833    0.1833 ^ _0653_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.1933    0.0000    0.1833 ^ _0678_/B (sky130_fd_sc_hd__nor3b_1)
+   0.0102    0.0801    0.1132    0.2965 v _0678_/Y (sky130_fd_sc_hd__nor3b_1)
+             0.0801    0.0002    0.2966 v _0696_/C (sky130_fd_sc_hd__maj3_1)
+   0.0095    0.1001    0.4025    0.6991 v _0696_/X (sky130_fd_sc_hd__maj3_1)
+             0.1001    0.0002    0.6993 v _0711_/C (sky130_fd_sc_hd__maj3_1)
+   0.0091    0.0974    0.4065    1.1058 v _0711_/X (sky130_fd_sc_hd__maj3_1)
+             0.0974    0.0000    1.1058 v _0729_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0964    0.4048    1.5106 v _0729_/X (sky130_fd_sc_hd__maj3_1)
+             0.0964    0.0001    1.5107 v _0747_/C (sky130_fd_sc_hd__maj3_1)
+   0.0099    0.1009    0.4093    1.9201 v _0747_/X (sky130_fd_sc_hd__maj3_1)
+             0.1009    0.0001    1.9201 v _0767_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0963    0.4055    2.3257 v _0767_/X (sky130_fd_sc_hd__maj3_1)
+             0.0963    0.0001    2.3258 v _0781_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4058    2.7316 v _0781_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0000    2.7316 v _0799_/C (sky130_fd_sc_hd__maj3_1)
+   0.0110    0.1065    0.4151    3.1468 v _0799_/X (sky130_fd_sc_hd__maj3_1)
+             0.1065    0.0002    3.1470 v _0816_/C (sky130_fd_sc_hd__maj3_1)
+   0.0094    0.0988    0.4098    3.5567 v _0816_/X (sky130_fd_sc_hd__maj3_1)
+             0.0988    0.0000    3.5568 v _0817_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0043    0.1718    0.1912    3.7479 ^ _0817_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.1718    0.0001    3.7480 ^ _0818_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0028    0.0787    0.0597    3.8077 v _0818_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0787    0.0000    3.8078 v _0823_/B (sky130_fd_sc_hd__nor3_1)
+   0.0035    0.1853    0.1877    3.9955 ^ _0823_/Y (sky130_fd_sc_hd__nor3_1)
+             0.1853    0.0000    3.9955 ^ _0824_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0037    0.3347    0.0672    4.0627 v _0824_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.3347    0.0000    4.0628 v _1099_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 4.0628   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Startpoint: _1106_/Q (internal pin)
+Endpoint: _1098_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0053    0.0000    0.0000    0.0000 ^ _1106_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0000    0.0000    0.0000 ^ _0653_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0089    0.1933    0.1833    0.1833 ^ _0653_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.1933    0.0000    0.1833 ^ _0678_/B (sky130_fd_sc_hd__nor3b_1)
+   0.0102    0.0801    0.1132    0.2965 v _0678_/Y (sky130_fd_sc_hd__nor3b_1)
+             0.0801    0.0002    0.2966 v _0696_/C (sky130_fd_sc_hd__maj3_1)
+   0.0095    0.1001    0.4025    0.6991 v _0696_/X (sky130_fd_sc_hd__maj3_1)
+             0.1001    0.0002    0.6993 v _0711_/C (sky130_fd_sc_hd__maj3_1)
+   0.0091    0.0974    0.4065    1.1058 v _0711_/X (sky130_fd_sc_hd__maj3_1)
+             0.0974    0.0000    1.1058 v _0729_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0964    0.4048    1.5106 v _0729_/X (sky130_fd_sc_hd__maj3_1)
+             0.0964    0.0001    1.5107 v _0747_/C (sky130_fd_sc_hd__maj3_1)
+   0.0099    0.1009    0.4093    1.9201 v _0747_/X (sky130_fd_sc_hd__maj3_1)
+             0.1009    0.0001    1.9201 v _0767_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0963    0.4055    2.3257 v _0767_/X (sky130_fd_sc_hd__maj3_1)
+             0.0963    0.0001    2.3258 v _0781_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4058    2.7316 v _0781_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0000    2.7316 v _0799_/C (sky130_fd_sc_hd__maj3_1)
+   0.0110    0.1065    0.4151    3.1468 v _0799_/X (sky130_fd_sc_hd__maj3_1)
+             0.1065    0.0002    3.1470 v _0801_/A2 (sky130_fd_sc_hd__a21oi_1)
+   0.0042    0.1427    0.1790    3.3260 ^ _0801_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.1427    0.0001    3.3260 ^ _0806_/B (sky130_fd_sc_hd__nor3_1)
+   0.0031    0.3145    0.0705    3.3965 v _0806_/Y (sky130_fd_sc_hd__nor3_1)
+             0.3145    0.0000    3.3965 v _0807_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0056    0.1760    0.2554    3.6519 ^ _0807_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.1760    0.0001    3.6520 ^ _1098_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.6520   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Startpoint: _1106_/Q (internal pin)
+Endpoint: _1097_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0053    0.0000    0.0000    0.0000 ^ _1106_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0000    0.0000    0.0000 ^ _0653_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.0089    0.1933    0.1833    0.1833 ^ _0653_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+             0.1933    0.0000    0.1833 ^ _0678_/B (sky130_fd_sc_hd__nor3b_1)
+   0.0102    0.0801    0.1132    0.2965 v _0678_/Y (sky130_fd_sc_hd__nor3b_1)
+             0.0801    0.0002    0.2966 v _0696_/C (sky130_fd_sc_hd__maj3_1)
+   0.0095    0.1001    0.4025    0.6991 v _0696_/X (sky130_fd_sc_hd__maj3_1)
+             0.1001    0.0002    0.6993 v _0711_/C (sky130_fd_sc_hd__maj3_1)
+   0.0091    0.0974    0.4065    1.1058 v _0711_/X (sky130_fd_sc_hd__maj3_1)
+             0.0974    0.0000    1.1058 v _0729_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0964    0.4048    1.5106 v _0729_/X (sky130_fd_sc_hd__maj3_1)
+             0.0964    0.0001    1.5107 v _0747_/C (sky130_fd_sc_hd__maj3_1)
+   0.0099    0.1009    0.4093    1.9201 v _0747_/X (sky130_fd_sc_hd__maj3_1)
+             0.1009    0.0001    1.9201 v _0767_/C (sky130_fd_sc_hd__maj3_1)
+   0.0089    0.0963    0.4055    2.3257 v _0767_/X (sky130_fd_sc_hd__maj3_1)
+             0.0963    0.0001    2.3258 v _0781_/C (sky130_fd_sc_hd__maj3_1)
+   0.0092    0.0977    0.4058    2.7316 v _0781_/X (sky130_fd_sc_hd__maj3_1)
+             0.0977    0.0000    2.7317 v _0782_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0045    0.1764    0.1942    2.9259 ^ _0782_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.1764    0.0001    2.9260 ^ _0783_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0038    0.0854    0.0669    2.9929 v _0783_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.0854    0.0000    2.9929 v _0788_/B (sky130_fd_sc_hd__nor3_1)
+   0.0037    0.1888    0.1929    3.1858 ^ _0788_/Y (sky130_fd_sc_hd__nor3_1)
+             0.1888    0.0000    3.1859 ^ _0789_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0043    0.3468    0.0717    3.2576 v _0789_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.3468    0.0001    3.2576 v _1097_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.2576   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Startpoint: _1139_/Q (internal pin)
+Endpoint: _1094_ (rising edge-triggered flip-flop)
+Path Group: (none)
+Path Type: max
+
+      Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------
+   0.0312    0.0000    0.0000    0.0000 v _1139_/Q (sky130_fd_sc_hd__dfrtp_1)
+             0.0016    0.0008    0.0008 v _0655_/A (sky130_fd_sc_hd__nor3b_1)
+   0.0877    2.5746    1.9504    1.9512 ^ _0655_/Y (sky130_fd_sc_hd__nor3b_1)
+             2.5746    0.0029    1.9541 ^ _0732_/A1 (sky130_fd_sc_hd__o21ai_0)
+   0.0034    0.3295    0.3341    2.2882 v _0732_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.3295    0.0000    2.2882 v _0733_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0030    0.1399    0.2185    2.5068 ^ _0733_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.1399    0.0000    2.5068 ^ _0734_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.0033    0.1828    0.0967    2.6034 v _0734_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.1828    0.0000    2.6035 v _0735_/B1 (sky130_fd_sc_hd__o21ai_0)
+   0.0036    0.2117    0.1340    2.7375 ^ _0735_/Y (sky130_fd_sc_hd__o21ai_0)
+             0.2117    0.0000    2.7375 ^ _0737_/B1 (sky130_fd_sc_hd__a221oi_1)
+   0.0032    0.3918    0.1118    2.8493 v _0737_/Y (sky130_fd_sc_hd__a221oi_1)
+             0.3918    0.0000    2.8494 v _0739_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.0065    0.2048    0.2967    3.1461 ^ _0739_/Y (sky130_fd_sc_hd__a21oi_1)
+             0.2048    0.0002    3.1463 ^ _1094_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 3.1463   data arrival time
+-------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             3.55e-13   3.42e-13   1.52e-09   1.52e-09   0.0%
+Combinational          3.23e-08   7.63e-04   1.16e-09   7.63e-04 100.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.23e-08   7.63e-04   2.68e-09   7.63e-04 100.0%
+                           0.0%     100.0%       0.0%
