@@ -6,6 +6,10 @@
 *.rpt
 *.def
 *_synth.v
+*.out
+*.log
+*.dot
+*.gds
 # Python cache & virtual environments
 __pycache__/
 *.py[cod]
